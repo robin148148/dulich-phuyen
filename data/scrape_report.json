@@ -1,0 +1,41 @@
+{
+  "updated_at": "2026-12-12T01:32:45Z",
+  "duration_seconds": 25.2,
+  "total_places": 360,
+  "by_category": {
+    "Ăn chơi & Giải trí": 48,
+    "Điểm tham quan": 112,
+    "Khách sạn / Resort": 75,
+    "Nhà hàng / Quán ăn": 71,
+    "Cà phê": 54
+  },
+  "by_district": {
+    "TX. Đông Hòa": 34,
+    "Huyện Tuy An": 55,
+    "TP. Tuy Hòa": 174,
+    "TX. Sông Cầu": 38,
+    "Huyện Sơn Hòa": 11,
+    "Huyện Sông Hinh": 17,
+    "Huyện Phú Hòa": 11,
+    "Huyện Đồng Xuân": 14,
+    "Huyện Tây Hòa": 6
+  },
+  "by_source": {
+    "seed_expansion": 66,
+    "curated": 100,
+    "osm_overpass": 194
+  },
+  "photos": {
+    "exact_verified": 154,
+    "area_verified": 206,
+    "none": 0,
+    "unique_verified_urls": 93,
+    "removed_broken_urls": 0
+  },
+  "engines": [
+    "Curated Phú Yên Base + Expansion",
+    "OpenStreetMap Overpass API",
+    "Scrapling Web Fetcher (Wikipedia & Official Websites)",
+    "Wikimedia Commons & Wikipedia Geo/Title Image API"
+  ]
+}

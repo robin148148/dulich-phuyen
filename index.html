@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B3D4C">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Phú Yên Atlas — Bản đồ du lịch, ăn chơi, ẩm thực, cà phê và khách sạn toàn tỉnh Phú Yên với hình ảnh thực tế và gợi ý trải nghiệm hấp dẫn.">
+  <title>Phú Yên Atlas — Bản Đồ Du Lịch, Ăn Chơi &amp; Ẩm Thực Toàn Tỉnh</title>
+
+  <!-- Editorial Vietnamese Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+
+  <!-- Leaflet & MarkerCluster -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.css" />
+
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-root mobile-view-map" id="appRoot">
+
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="brand-block">
+        <div class="brand-mark" aria-hidden="true">
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">Phú Yên Atlas</h1>
+          <div class="brand-sub" id="headerStatsSub">Đang nạp dữ liệu toàn tỉnh Phú Yên...</div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="header-pill-btn desktop-only" id="desktopFavToggleBtn" type="button" aria-pressed="false">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+          </svg>
+          <span>Yêu thích</span>
+          <span class="fav-badge-count tabular" id="desktopFavCount">0</span>
+        </button>
+
+        <button class="header-pill-btn" id="openDownloadModalBtn" type="button">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Dữ liệu</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Offline Banner -->
+    <div class="offline-alert" id="offlineAlert">
+      Không thể tải lớp bản đồ nền trực tuyến. Bạn vẫn có thể tìm kiếm và tra cứu toàn bộ địa điểm Phú Yên ngoại tuyến.
+    </div>
+
+    <!-- Main Body -->
+    <main class="app-body">
+
+      <!-- Sidebar (Desktop) & Explore/Favorites List (Mobile) -->
+      <aside class="explore-panel" id="explorePanel" aria-label="Danh sách địa điểm Phú Yên">
+        <div class="search-filter-area">
+          <div class="search-box">
+            <svg class="icon search-leading" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input type="search" id="searchInput" placeholder="Tìm Gành Đá Đĩa, ăn chơi, Sông Hinh, bánh canh..." autocomplete="off">
+            <button class="clear-search-btn" id="clearSearchBtn" type="button" aria-label="Xóa tìm kiếm">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+            </button>
+          </div>
+
+          <div class="categories-scroll" id="sidebarCategories">
+            <button class="cat-chip active" data-cat="ALL" type="button">Tất cả</button>
+            <button class="cat-chip" data-cat="Điểm tham quan" type="button"><span class="cat-dot" style="background:var(--cat-tq)"></span>Thắng cảnh</button>
+            <button class="cat-chip" data-cat="Ăn chơi & Giải trí" type="button"><span class="cat-dot" style="background:var(--cat-ac)"></span>Ăn chơi</button>
+            <button class="cat-chip" data-cat="Nhà hàng / Quán ăn" type="button"><span class="cat-dot" style="background:var(--cat-nh)"></span>Ẩm thực</button>
+            <button class="cat-chip" data-cat="Cà phê" type="button"><span class="cat-dot" style="background:var(--cat-cf)"></span>Cà phê</button>
+            <button class="cat-chip" data-cat="Khách sạn / Resort" type="button"><span class="cat-dot" style="background:var(--cat-ks)"></span>Lưu trú</button>
+          </div>
+
+          <div class="filter-controls-row">
+            <select class="select-field" id="districtSelect" aria-label="Lọc theo Huyện hoặc Thị xã">
+              <option value="ALL">Toàn tỉnh Phú Yên (9 huyện/TX)</option>
+              <option value="TP. Tuy Hòa">TP. Tuy Hòa</option>
+              <option value="Huyện Tuy An">Huyện Tuy An</option>
+              <option value="TX. Sông Cầu">TX. Sông Cầu</option>
+              <option value="TX. Đông Hòa">TX. Đông Hòa</option>
+              <option value="Huyện Sơn Hòa">Huyện Sơn Hòa</option>
+              <option value="Huyện Tây Hòa">Huyện Tây Hòa</option>
+              <option value="Huyện Phú Hòa">Huyện Phú Hòa</option>
+              <option value="Huyện Sông Hinh">Huyện Sông Hinh</option>
+              <option value="Huyện Đồng Xuân">Huyện Đồng Xuân</option>
+            </select>
+
+            <select class="select-field" id="sortSelect" aria-label="Sắp xếp địa điểm">
+              <option value="featured">Nổi bật &amp; Ảnh thực</option>
+              <option value="rating">Đánh giá cao nhất</option>
+              <option value="popular">Nhiều lượt đánh giá</option>
+              <option value="distance">Gần vị trí của tôi</option>
+            </select>
+          </div>
+
+          <div class="filter-toggle-row">
+            <label class="check-pill">
+              <input type="checkbox" id="exactPhotoOnly">
+              <span>Chỉ hiện điểm có ảnh thực tại chỗ</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="list-summary-bar">
+          <span id="placesCount" class="tabular">Đang tải địa điểm...</span>
+          <span id="activeFilterNote">Toàn tỉnh</span>
+        </div>
+
+        <div class="places-scroll-container" id="placesList"></div>
+      </aside>
+
+      <!-- Map Stage -->
+      <section class="map-stage" aria-label="Bản đồ tương tác Phú Yên">
+        <div id="map"></div>
+
+        <!-- Mobile Floating Search & Category Overlay -->
+        <div class="mobile-map-overlay" id="mobileMapOverlay">
+          <div class="mobile-search-row">
+            <div class="search-box">
+              <svg class="icon search-leading" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+              </svg>
+              <input type="search" id="mobileSearchInput" placeholder="Tìm nhanh địa điểm, món ngon..." autocomplete="off">
+            </div>
+            <button class="mobile-filter-btn" id="openMobileFilterBtn" type="button" aria-label="Bộ lọc nâng cao">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="categories-scroll" id="mobileCategories">
+            <button class="cat-chip active" data-cat="ALL" type="button">Tất cả</button>
+            <button class="cat-chip" data-cat="Điểm tham quan" type="button"><span class="cat-dot" style="background:var(--cat-tq)"></span>Thắng cảnh</button>
+            <button class="cat-chip" data-cat="Ăn chơi & Giải trí" type="button"><span class="cat-dot" style="background:var(--cat-ac)"></span>Ăn chơi</button>
+            <button class="cat-chip" data-cat="Nhà hàng / Quán ăn" type="button"><span class="cat-dot" style="background:var(--cat-nh)"></span>Ẩm thực</button>
+            <button class="cat-chip" data-cat="Cà phê" type="button"><span class="cat-dot" style="background:var(--cat-cf)"></span>Cà phê</button>
+            <button class="cat-chip" data-cat="Khách sạn / Resort" type="button"><span class="cat-dot" style="background:var(--cat-ks)"></span>Lưu trú</button>
+          </div>
+        </div>
+
+        <!-- Map FAB Controls -->
+        <div class="map-fab-stack">
+          <button class="fab-btn" id="layerBtn" type="button" title="Đổi lớp bản đồ" aria-label="Đổi lớp bản đồ">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+            </svg>
+          </button>
+          <button class="fab-btn" id="gpsBtn" type="button" title="Vị trí của tôi" aria-label="Định vị vị trí của tôi">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/>
+              <circle cx="12" cy="12" r="7"/>
+            </svg>
+          </button>
+          <button class="fab-btn" id="resetZoomBtn" type="button" title="Toàn cảnh Phú Yên" aria-label="Thu phóng toàn cảnh Phú Yên">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/>
+              <line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Base Layer Switcher Popover -->
+        <div class="layer-popover" id="layerPopover" role="menu">
+          <div class="layer-popover-title">Lớp bản đồ nền</div>
+          <button class="layer-option active" data-layer="googleStreets" type="button">Google Đường phố</button>
+          <button class="layer-option" data-layer="googleHybrid" type="button">Google Vệ tinh (Hybrid)</button>
+          <button class="layer-option" data-layer="googleTerrain" type="button">Google Địa hình</button>
+          <button class="layer-option" data-layer="cartoVoyager" type="button">CartoDB Tinh giản</button>
+          <button class="layer-option" data-layer="osmStandard" type="button">OpenStreetMap</button>
+        </div>
+
+        <!-- Mobile Swipeable Bottom Card Carousel -->
+        <div class="map-carousel-wrap" id="mapCarouselWrap">
+          <div class="map-carousel" id="mapCarousel"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="mobile-nav-bar" aria-label="Điều hướng chính">
+      <button class="nav-tab active" id="tabMapBtn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/>
+        </svg>
+        <span>Bản đồ</span>
+      </button>
+      <button class="nav-tab" id="tabListBtn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/>
+        </svg>
+        <span>Khám phá (<span id="tabCount" class="tabular">0</span>)</span>
+      </button>
+      <button class="nav-tab" id="tabFavBtn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+        </svg>
+        <span>Yêu thích (<span id="mobileFavCount" class="tabular">0</span>)</span>
+      </button>
+      <button class="nav-tab" id="tabDataBtn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        <span>Dữ liệu</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Detail Bottom Sheet -->
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <article class="detail-sheet" id="detailSheet" aria-modal="true" role="dialog" aria-labelledby="sheetTitle">
+    <div class="sheet-drag-zone" id="sheetDragZone" title="Kéo xuống để đóng">
+      <div class="sheet-handle"></div>
+    </div>
+
+    <div class="sheet-scroll" id="sheetScroll">
+      <div class="sheet-hero" id="sheetHero">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="sheet-content">
+        <div>
+          <h2 class="sheet-title" id="sheetTitle">Tên địa điểm</h2>
+          <p class="sheet-tagline" id="sheetTagline"></p>
+        </div>
+
+        <div class="sheet-meta-bar">
+          <span class="rating-chip tabular" id="sheetRating"></span>
+          <span id="sheetReviews" class="tabular"></span>
+          <span id="sheetDistance" class="tabular" style="display:none; color:var(--ocean-deep); font-weight:700;"></span>
+          <span class="price-text" id="sheetPrice" style="margin-left:auto;"></span>
+        </div>
+
+        <!-- Real-Time Weather & Windy Radar -->
+        <section class="weather-card is-loading" id="sheetWeatherCard" aria-live="polite">
+          <div class="weather-loading-row">Đang cập nhật thời tiết thời gian thực...</div>
+        </section>
+
+        <p class="sheet-story" id="sheetStory"></p>
+
+        <div id="sheetMustTryBlock">
+          <div class="sheet-section-label">Trải nghiệm &amp; Món nhất định phải thử</div>
+          <div class="must-try-list" id="sheetMustTryList"></div>
+        </div>
+
+        <div class="best-time-box" id="sheetBestTimeBox">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <div><strong>Thời điểm lý tưởng:</strong> <span id="sheetBestTime"></span></div>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-row">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><strong>Địa chỉ:</strong> <span id="sheetAddress"></span></div>
+          </div>
+          <div class="info-row">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div><strong>Giờ mở cửa:</strong> <span id="sheetHours"></span></div>
+          </div>
+          <div class="info-row">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div><strong>Liên hệ:</strong> <span id="sheetPhone"></span></div>
+          </div>
+          <div class="info-row" id="sheetWebsiteRow" style="display:none;">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <div><strong>Website:</strong> <a id="sheetWebsite" href="#" target="_blank" rel="noopener noreferrer" style="color:var(--ocean-deep); font-weight:600;"></a></div>
+          </div>
+        </div>
+
+        <div class="sheet-tags" id="sheetTags"></div>
+      </div>
+    </div>
+
+    <div class="sheet-sticky-cta">
+      <a class="cta-btn primary" id="sheetMapsBtn" href="#" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        <span>Chỉ đường Maps</span>
+      </a>
+      <a class="cta-btn" id="sheetCallBtn" href="#">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>Gọi điện</span>
+      </a>
+    </div>
+  </article>
+
+  <!-- Mobile Filter Modal -->
+  <div class="modal-overlay" id="mobileFilterModal" aria-modal="true" role="dialog">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>Bộ lọc nâng cao</h2>
+        <button class="modal-close-btn" id="closeMobileFilterBtn" type="button" aria-label="Đóng">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <label style="font-size:0.82rem; font-weight:700; color:var(--ink-secondary);">Khu vực (9 Huyện / Thị xã / TP)</label>
+        <select class="select-field" id="mobileDistrictSelect" style="height:44px;">
+          <option value="ALL">Toàn tỉnh Phú Yên (9 huyện/TX)</option>
+          <option value="TP. Tuy Hòa">TP. Tuy Hòa</option>
+          <option value="Huyện Tuy An">Huyện Tuy An</option>
+          <option value="TX. Sông Cầu">TX. Sông Cầu</option>
+          <option value="TX. Đông Hòa">TX. Đông Hòa</option>
+          <option value="Huyện Sơn Hòa">Huyện Sơn Hòa</option>
+          <option value="Huyện Tây Hòa">Huyện Tây Hòa</option>
+          <option value="Huyện Phú Hòa">Huyện Phú Hòa</option>
+          <option value="Huyện Sông Hinh">Huyện Sông Hinh</option>
+          <option value="Huyện Đồng Xuân">Huyện Đồng Xuân</option>
+        </select>
+
+        <label style="font-size:0.82rem; font-weight:700; color:var(--ink-secondary); margin-top:4px;">Sắp xếp danh sách</label>
+        <select class="select-field" id="mobileSortSelect" style="height:44px;">
+          <option value="featured">Nổi bật &amp; Ảnh thực</option>
+          <option value="rating">Đánh giá cao nhất</option>
+          <option value="popular">Nhiều lượt đánh giá</option>
+          <option value="distance">Gần vị trí của tôi</option>
+        </select>
+
+        <label class="check-pill" style="margin-top:6px;">
+          <input type="checkbox" id="mobileExactPhotoOnly">
+          <span>Chỉ hiển thị địa điểm có ảnh thực tại chỗ</span>
+        </label>
+
+        <div style="display:flex; gap:10px; margin-top:10px;">
+          <button class="cta-btn" id="resetFiltersBtn" type="button">Đặt lại</button>
+          <button class="cta-btn primary" id="applyMobileFilterBtn" type="button">Áp dụng bộ lọc</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Download Center & Data Report Modal -->
+  <div class="modal-overlay" id="downloadModal" aria-modal="true" role="dialog">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>Trung tâm Dữ liệu Phú Yên</h2>
+        <button class="modal-close-btn" id="closeDownloadModalBtn" type="button" aria-label="Đóng">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="scrape-stats-box">
+          <div style="font-weight:700; color:var(--ink-primary);">Thống kê dữ liệu quét đa lõi (OSM Overpass + Scrapling + Wikimedia)</div>
+          <div id="scrapeUpdatedAt">Cập nhật gần nhất: --</div>
+          <div class="scrape-stats-grid">
+            <div class="stat-mini"><strong id="statTotal" class="tabular">0</strong><span>Địa điểm</span></div>
+            <div class="stat-mini"><strong id="statExactPhotos" class="tabular">0</strong><span>Ảnh tại chỗ</span></div>
+            <div class="stat-mini"><strong id="statDistricts" class="tabular">9</strong><span>Huyện / TX</span></div>
+          </div>
+        </div>
+
+        <div class="download-item" id="dlCsvCard">
+          <div>
+            <div class="download-item-title">Bảng tính CSV (Excel / Google Sheets)</div>
+            <div class="download-item-desc">Chuẩn UTF-8 BOM tiếng Việt, sinh động theo dữ liệu mới nhất.</div>
+          </div>
+          <button class="dl-btn" id="btnDownloadCsv" type="button">Tải CSV</button>
+        </div>
+
+        <div class="download-item" id="dlGeoJsonCard">
+          <div>
+            <div class="download-item-title">Dữ liệu bản đồ GeoJSON</div>
+            <div class="download-item-desc">Chuẩn Point FeatureCollection cho QGIS, ArcGIS, Mapbox, Google Earth.</div>
+          </div>
+          <button class="dl-btn" id="btnDownloadGeoJson" type="button">Tải GeoJSON</button>
+        </div>
+
+        <div class="download-item" id="dlJsonCard">
+          <div>
+            <div class="download-item-title">Tệp JSON đầy đủ (Kèm URL ảnh &amp; gợi ý)</div>
+            <div class="download-item-desc">Dữ liệu chuẩn hóa đầy đủ phục vụ tích hợp API hoặc lưu trữ ngoại tuyến.</div>
+          </div>
+          <button class="dl-btn" id="btnDownloadJson" type="button">Tải JSON</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Windy Rain Radar Modal -->
+  <div class="modal-overlay" id="windyRadarModal" aria-modal="true" role="dialog" aria-labelledby="radarModalTitle">
+    <div class="modal-card radar-modal-card">
+      <div class="modal-header">
+        <h2 id="radarModalTitle">Radar mưa Windy trực tiếp</h2>
+        <button class="modal-close-btn" id="closeWindyRadarBtn" type="button" aria-label="Đóng radar mưa">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" style="padding:14px; gap:12px;">
+        <div class="radar-frame-wrap">
+          <iframe id="windyRadarFrame" title="Bản đồ radar mưa Windy Phú Yên" src="" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+          <span id="radarCoordsLabel" class="tabular" style="font-size:0.78rem; color:var(--ink-secondary);"></span>
+          <a class="dl-btn" id="radarExternalLink" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; text-decoration:none;">
+            <span>Mở toàn màn hình trên Windy.com ↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Photo Lightbox -->
+  <div class="lightbox-overlay" id="lightboxOverlay" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxCloseBtn" type="button" aria-label="Đóng ảnh">
+      <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="" referrerpolicy="no-referrer">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
+  <!-- Pre-bundled fallback for offline / file:// access -->
+  <script src="data/places.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
