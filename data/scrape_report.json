@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T01:32:45Z",
-  "duration_seconds": 25.2,
+  "updated_at": "2026-12-12T02:22:27Z",
+  "duration_seconds": 42.5,
   "total_places": 360,
   "by_category": {
     "Ăn chơi & Giải trí": 48,
@@ -26,11 +26,11 @@
     "osm_overpass": 194
   },
   "photos": {
-    "exact_verified": 154,
-    "area_verified": 206,
+    "exact_verified": 72,
+    "area_verified": 288,
     "none": 0,
-    "unique_verified_urls": 93,
-    "removed_broken_urls": 0
+    "unique_verified_urls": 54,
+    "removed_broken_urls": 2
   },
   "engines": [
     "Curated Phú Yên Base + Expansion",
