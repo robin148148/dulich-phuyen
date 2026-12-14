@@ -1,5 +1,40 @@
 [
   {
+    "id": "KS06",
+    "name": "Zannier Hotels Bãi San Hô",
+    "category": "Khách sạn / Resort",
+    "subcategory": "Resort siêu sang Ultra-Luxury",
+    "address": "Thôn Hòa Thạnh, Xã Xuân Cảnh, Thị xã Sông Cầu",
+    "district": "TX. Sông Cầu",
+    "lat": 13.5684,
+    "lng": 109.3125,
+    "rating": 4.8,
+    "review_count": 680,
+    "price_range": "9.500.000 - 28.000.000 VNĐ / đêm",
+    "hours": "Lễ tân 24/7",
+    "phone": "+84 257 3830 000",
+    "website": "https://www.zannierhotels.com/baisanho/en/",
+    "tagline": "Resort siêu sang Ultra-Luxury nổi bật tại TX. Sông Cầu — trải nghiệm không thể bỏ lỡ ở Phú Yên",
+    "highlights": "Khu nghỉ dưỡng biệt lập đẳng cấp hàng đầu châu Á trải dài trên 98ha đồi núi và vịnh biển riêng, biệt thự mái tranh truyền thống độc bản.",
+    "must_try": [
+      "Nghỉ dưỡng tiện nghi & sạch sẽ",
+      "Thuận tiện di chuyển các điểm tham quan",
+      "Đón gió biển / bình minh Phú Yên"
+    ],
+    "best_time": "Quanh năm (Đẹp nhất mùa nắng tháng 2 - tháng 8)",
+    "tags": [
+      "Sông Cầu",
+      "Lưu trú",
+      "Nghỉ dưỡng"
+    ],
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
+    "image_match": "exact",
+    "image_credit": "Website chính thức",
+    "gmaps_url": "https://maps.google.com/?q=13.5684,109.3125",
+    "source": "curated",
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
     "id": "AC13",
     "name": "Cắm Trại Đêm & Đón Bình Minh Bãi Môn - Mũi Điện",
     "category": "Ăn chơi & Giải trí",
@@ -33,7 +68,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.8858,109.4535",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC12",
@@ -69,7 +104,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2255,109.3038",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ01",
@@ -104,7 +139,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1118,109.3144",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ03",
@@ -139,7 +174,7 @@
     "image_credit": "Wikipedia / Wikimedia",
     "gmaps_url": "https://maps.google.com/?q=13.0886,109.3087",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ06",
@@ -174,7 +209,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.8865,109.4528",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_TQ02",
@@ -209,7 +244,7 @@
     "image_credit": "Wikipedia / Wikimedia",
     "gmaps_url": "https://maps.google.com/?q=12.878,109.4015",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS02",
@@ -244,7 +279,7 @@
     "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1112,109.3155",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_TQ01",
@@ -275,12 +310,12 @@
       "Săn mây",
       "Đông Hòa"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/N%C3%BAi_%C4%90%C3%A1_Bia%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG/960px-N%C3%BAi_%C4%90%C3%A1_Bia%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=12.8935,109.3912",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ21",
@@ -315,7 +350,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.8465,109.4326",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC04",
@@ -351,43 +386,7 @@
     "image_credit": "Wikimedia Commons (GPS)",
     "gmaps_url": "https://maps.google.com/?q=13.0965,109.3204",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "EX_TQ07",
-    "name": "Thác Vực Hòm & Vực Song (Tuy An)",
-    "category": "Điểm tham quan",
-    "subcategory": "Thác đá bazan cột lục giác kỳ vĩ",
-    "address": "Thôn Vĩnh Xuân, Xã An Lĩnh, Huyện Tuy An",
-    "district": "Huyện Tuy An",
-    "lat": 13.2895,
-    "lng": 109.139,
-    "rating": 4.7,
-    "review_count": 480,
-    "price_range": "Miễn phí (Gửi xe 10.000 VNĐ)",
-    "hours": "07:00 - 17:00",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "'Gành Đá Đĩa trên cạn' giữa núi rừng Tuy An với dòng thác cao 20m",
-    "highlights": "Kiệt tác địa chất hiếm có với những cột đá bazan dựng đứng giống hệt Gành Đá Đĩa bao quanh dòng thác đổ trắng xóa xuống hồ nước xanh mát, kết nối liền mạch với Vực Song thơ mộng.",
-    "must_try": [
-      "Chụp ảnh cột đá bazan dựng đứng",
-      "Tắm hồ nước mát dưới chân thác",
-      "Cắm trại picnic bên suối"
-    ],
-    "best_time": "08:00 - 15:00",
-    "tags": [
-      "Thác đá bazan",
-      "Tuy An",
-      "Kỳ quan",
-      "Trekking"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a.jpg/960px-G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "image_match": "exact",
-    "image_credit": "Wikipedia (VI)",
-    "gmaps_url": "https://maps.google.com/?q=13.2895,109.139",
-    "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_TQ03",
@@ -423,41 +422,7 @@
     "image_credit": "Wikipedia / Wikimedia",
     "gmaps_url": "https://maps.google.com/?q=13.4385,109.2935",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "EX_TQ13",
-    "name": "Nhà Thờ Bác Hồ (Cao Nguyên Vân Hòa)",
-    "category": "Điểm tham quan",
-    "subcategory": "Di tích lịch sử văn hóa trên cao nguyên",
-    "address": "Thôn Tân Hội, Xã Sơn Hội, Huyện Sơn Hòa",
-    "district": "Huyện Sơn Hòa",
-    "lat": 13.2345,
-    "lng": 109.029,
-    "rating": 4.7,
-    "review_count": 460,
-    "price_range": "Miễn phí",
-    "hours": "07:00 - 17:00",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "Không gian tưởng niệm trang nghiêm giữa rừng cây xanh mát Vân Hòa",
-    "highlights": "Di tích lịch sử cấp quốc gia giàu ý nghĩa được quân dân Phú Yên xây dựng từ năm 1969, khuôn viên rợp bóng cây cổ thụ và hoa sen thanh tịnh.",
-    "must_try": [
-      "Viếng Nhà thờ Bác Hồ",
-      "Dạo khuôn viên vườn cây cao nguyên"
-    ],
-    "best_time": "08:00 - 16:00",
-    "tags": [
-      "Di tích",
-      "Sơn Hòa",
-      "Cao nguyên Vân Hòa"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
-    "gmaps_url": "https://maps.google.com/?q=13.2345,109.029",
-    "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC08",
@@ -493,7 +458,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1878,109.2986",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC14",
@@ -529,7 +494,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.8698,109.4198",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "SH04",
@@ -565,7 +530,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=12.9785,108.902",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ05",
@@ -600,7 +565,7 @@
     "image_credit": "Wikipedia / Wikimedia",
     "gmaps_url": "https://maps.google.com/?q=12.8837,109.4583",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS01",
@@ -635,7 +600,7 @@
     "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1165,109.3112",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ08",
@@ -670,7 +635,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1751,109.2947",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ10",
@@ -705,7 +670,7 @@
     "image_credit": "Wikipedia / Wikimedia",
     "gmaps_url": "https://maps.google.com/?q=13.2847,109.2272",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC01",
@@ -741,7 +706,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0998,109.3186",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ25",
@@ -771,12 +736,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tuy_Ho%C3%A0_beach%2C_Ph%C3%BA_Y%C3%AAn.jpg/960px-Tuy_Ho%C3%A0_beach%2C_Ph%C3%BA_Y%C3%AAn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.1032,109.3210",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ14",
@@ -811,42 +776,7 @@
     "image_credit": "Wikipedia / Wikimedia",
     "gmaps_url": "https://maps.google.com/?q=13.4862,109.2371",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "EX_TQ09",
-    "name": "Chùa Bảo Lâm Tuy Hòa",
-    "category": "Điểm tham quan",
-    "subcategory": "Ngôi chùa cổ chân núi Chóp Chài",
-    "address": "Thôn Liên Trì, Xã Bình Kiến, TP. Tuy Hòa",
-    "district": "TP. Tuy Hòa",
-    "lat": 13.1282,
-    "lng": 109.2778,
-    "rating": 4.6,
-    "review_count": 870,
-    "price_range": "Miễn phí",
-    "hours": "06:00 - 18:00",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "Cảnh chùa thanh tịnh tựa lưng núi Chóp Chài với tượng Phật trắng cao 18m",
-    "highlights": "Ngôi cổ tự uy nghiêm nằm dưới chân núi Chóp Chài giữa rặng cây xanh mát, nổi bật với tượng Phật Thích Ca trắng tinh khôi tọa trên đài sen nhìn xuống cánh đồng Tuy Hòa bát ngát.",
-    "must_try": [
-      "Chiêm bái tượng Phật trắng uy nghiêm",
-      "Ngắm cảnh đồng lúa & phố Tuy Hòa từ sườn núi"
-    ],
-    "best_time": "06:30 - 10:00 hoặc 15:30 - 17:30",
-    "tags": [
-      "Tâm linh",
-      "Chùa cổ",
-      "Núi Chóp Chài",
-      "Tuy Hòa"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
-    "gmaps_url": "https://maps.google.com/?q=13.1282,109.2778",
-    "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH17",
@@ -881,43 +811,7 @@
     "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1115,109.3158",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "EX_TQ06",
-    "name": "Hòn Chùa & Biển Long Thủy",
-    "category": "Điểm tham quan",
-    "subcategory": "Đảo gần bờ & Rạn san hô",
-    "address": "Xã An Phú, TP. Tuy Hòa",
-    "district": "TP. Tuy Hòa",
-    "lat": 13.168,
-    "lng": 109.3395,
-    "rating": 4.6,
-    "review_count": 530,
-    "price_range": "Thuê thuyền từ Long Thủy: 80k - 120k/người",
-    "hours": "07:00 - 17:00",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "Hòn đảo xanh thẫm cách bờ Long Thủy 15 phút cano với rạn san hô 100 ha",
-    "highlights": "Từ bãi biển Long Thủy êm đềm chỉ mất ít phút ra tới đảo Hòn Chùa — nơi có bãi cát trắng mịn, nước trong xanh nhìn thấy cá bơi và những rạn san hô đầy màu sắc.",
-    "must_try": [
-      "Lặn ngắm san hô quanh đảo Hòn Chùa",
-      "Cắm trại dã ngoại trên đảo",
-      "Ăn hải sản làng chài Long Thủy"
-    ],
-    "best_time": "07:30 - 15:00 (Tháng 3 - Tháng 8)",
-    "tags": [
-      "Biển đảo",
-      "San hô",
-      "Long Thủy",
-      "Tuy Hòa"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
-    "gmaps_url": "https://maps.google.com/?q=13.168,109.3395",
-    "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC05",
@@ -953,7 +847,7 @@
     "image_credit": "Wikimedia Commons (GPS)",
     "gmaps_url": "https://maps.google.com/?q=13.1168,109.3132",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ09",
@@ -988,41 +882,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.3582,109.2965",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "EX_TQ12",
-    "name": "Bãi Bàu & Bãi Tràm (Sông Cầu)",
-    "category": "Điểm tham quan",
-    "subcategory": "Vịnh biển cát mịn phía Bắc Phú Yên",
-    "address": "Xã Xuân Hải & Xuân Cảnh, Thị xã Sông Cầu",
-    "district": "TX. Sông Cầu",
-    "lat": 13.588,
-    "lng": 109.293,
-    "rating": 4.6,
-    "review_count": 390,
-    "price_range": "Miễn phí",
-    "hours": "Mở cả ngày",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "Dải biển xanh ngọc bích nằm gọn giữa hai mũi đá vươn ra đại dương",
-    "highlights": "Một trong những bãi tắm trong sạch và yên tĩnh nhất Bắc Phú Yên trên cung đường Quy Nhơn - Sông Cầu, có ghềnh đá đẹp, cát vàng mịn và hải sản tươi ngon ngay ven bãi.",
-    "must_try": [
-      "Tắm biển nước xanh ngọc",
-      "Thưởng thức hải sản tươi bên ghềnh đá"
-    ],
-    "best_time": "07:00 - 11:00 hoặc 15:00 - 17:30",
-    "tags": [
-      "Biển xanh",
-      "Sông Cầu",
-      "Nghỉ dưỡng"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
-    "gmaps_url": "https://maps.google.com/?q=13.588,109.293",
-    "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_TQ04",
@@ -1053,12 +913,12 @@
       "Sông Cầu",
       "Làng chài"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.457,109.306",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "SH01",
@@ -1094,7 +954,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=12.8832,108.8425",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC07",
@@ -1130,7 +990,7 @@
     "image_credit": "Wikimedia Commons (GPS)",
     "gmaps_url": "https://maps.google.com/?q=13.1018,109.3068",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC18",
@@ -1161,12 +1021,12 @@
       "Săn mây",
       "Khí hậu mát"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/%E8%9C%80%E6%B1%89%E4%B8%9E%E7%9B%B8%E5%BF%A0%E6%AD%A6%E4%BE%AF%E8%AF%B8%E8%91%9B%E4%BA%AE.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.2665,109.048",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ18",
@@ -1201,7 +1061,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0765,109.3278",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ02",
@@ -1236,7 +1096,7 @@
     "image_credit": "Wikipedia / Wikimedia",
     "gmaps_url": "https://maps.google.com/?q=13.3512,109.2974",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ11",
@@ -1271,7 +1131,7 @@
     "image_credit": "Wikipedia / Wikimedia",
     "gmaps_url": "https://maps.google.com/?q=13.2562,109.2667",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ12",
@@ -1306,7 +1166,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2263,109.3045",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC11",
@@ -1342,7 +1202,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0894,109.3134",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC03",
@@ -1378,7 +1238,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0985,109.315",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ24",
@@ -1408,12 +1268,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=12.9863,109.1124",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "SH02",
@@ -1444,47 +1304,12 @@
       "Cảnh đẹp",
       "Hoàng hôn"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=12.952,108.9185",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "EX_TQ10",
-    "name": "Đập Tam Giang (Tuy An)",
-    "category": "Điểm tham quan",
-    "subcategory": "Thác tràn dòng sông Cái & Check-in mộc mạc",
-    "address": "Xã An Thạch & An Dân, Huyện Tuy An",
-    "district": "Huyện Tuy An",
-    "lat": 13.2798,
-    "lng": 109.2202,
-    "rating": 4.5,
-    "review_count": 410,
-    "price_range": "Miễn phí",
-    "hours": "Mở cả ngày",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "Bức rèm nước bạc trên sông Cái cách Nhà thờ Mằng Lăng vài phút chạy xe",
-    "highlights": "Con đập tràn dài hơn 1km tạo nên màn nước trắng xóa cực kỳ ăn ảnh, nơi người dân địa phương quăng chài thả lưới trong ánh nắng chiều vàng óng.",
-    "must_try": [
-      "Chụp ảnh đập tràn & thuyền chài",
-      "Kết hợp tham quan Nhà thờ Mằng Lăng ngay gần đó"
-    ],
-    "best_time": "06:30 - 09:00 hoặc 16:00 - 17:30",
-    "tags": [
-      "Đập tràn",
-      "Sông nước",
-      "Tuy An",
-      "Nhiếp ảnh"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
-    "gmaps_url": "https://maps.google.com/?q=13.2798,109.2202",
-    "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ22",
@@ -1519,7 +1344,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2421,109.3242",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "DX03",
@@ -1548,12 +1373,12 @@
       "Đồng Xuân",
       "Bình yên"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.3652,109.0468",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ17",
@@ -1588,42 +1413,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0782,109.3305",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "EX_TQ08",
-    "name": "Di Tích Quốc Gia Địa Đạo Gò Thì Thùng",
-    "category": "Điểm tham quan",
-    "subcategory": "Di tích lịch sử & Trường đua ngựa truyền thống",
-    "address": "Xã An Xuân, Huyện Tuy An",
-    "district": "Huyện Tuy An",
-    "lat": 13.2495,
-    "lng": 109.1685,
-    "rating": 4.5,
-    "review_count": 310,
-    "price_range": "Miễn phí",
-    "hours": "07:00 - 17:00",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "Một trong ba địa đạo lớn nhất Việt Nam và vùng cao nguyên lộng gió",
-    "highlights": "Hệ thống địa đạo dài gần 2km đào xuyên lòng đất đỏ bazan từ năm 1964, đồng thời là nơi diễn ra lễ hội đua ngựa Gò Thì Thùng nức tiếng vào mùng 9 Tết hàng năm.",
-    "must_try": [
-      "Tham quan lòng địa đạo lịch sử",
-      "Ngắm đồi xanh cao nguyên An Xuân"
-    ],
-    "best_time": "08:00 - 16:00 (Đặc biệt mùng 9 Tết có hội đua ngựa)",
-    "tags": [
-      "Di tích lịch sử",
-      "Địa đạo",
-      "Tuy An",
-      "Lễ hội"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
-    "gmaps_url": "https://maps.google.com/?q=13.2495,109.1685",
-    "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "DX02",
@@ -1657,7 +1447,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.362,108.9925",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "SH03",
@@ -1691,7 +1481,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.0685,108.774",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC09",
@@ -1727,42 +1517,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.0974,109.308",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "TQ13",
-    "name": "Cầu gỗ Ông Cọp (Cầu Miếu Ông Cọp)",
-    "category": "Điểm tham quan",
-    "subcategory": "Cầu gỗ dài nhất Việt Nam",
-    "address": "Xã An Ninh Tây, Huyện Tuy An",
-    "district": "Huyện Tuy An",
-    "lat": 13.3283,
-    "lng": 109.2319,
-    "rating": 4.4,
-    "review_count": 1650,
-    "price_range": "5.000 VNĐ / xe máy, 1.000 VNĐ / người đi bộ",
-    "hours": "Mở cả ngày",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "Cầu gỗ dài nhất Việt Nam nổi bật tại Huyện Tuy An — trải nghiệm không thể bỏ lỡ ở Phú Yên",
-    "highlights": "Cây cầu gỗ dài nhất Việt Nam (khoảng 800m) bắc qua hạ lưu sông Bình Bá, điểm chụp ảnh mộc mạc và lối tắt tiện lợi đi Gành Đá Đĩa.",
-    "must_try": [
-      "Chụp ảnh check-in toàn cảnh",
-      "Khám phá thiên nhiên Huyện Tuy An",
-      "Kết hợp thưởng thức đặc sản lân cận"
-    ],
-    "best_time": "06:00 - 09:30 hoặc 15:30 - 17:30 (Nắng dịu, ảnh đẹp)",
-    "tags": [
-      "Tuy An",
-      "Thắng cảnh",
-      "Check-in"
-    ],
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Mike_VI_the_Tiger_%28Louisiana_State_University_mascot%29_%28reverse%29.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "image_match": "exact",
-    "image_credit": "Wikipedia (VI)",
-    "gmaps_url": "https://maps.google.com/?q=13.3283,109.2319",
-    "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC02",
@@ -1798,7 +1553,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0958,109.3168",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ07",
@@ -1833,7 +1588,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.8715,109.4182",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ16",
@@ -1863,12 +1618,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/D%C3%A2n-bi%E1%BB%83u_%C4%91%C6%A1n-v%E1%BB%8B_Ph%C3%BA-Y%C3%AAn_Cao_V%C4%83n_Chi%E1%BB%83u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.2625,109.0431",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ15",
@@ -1903,7 +1658,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.5412,109.2785",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC16",
@@ -1934,12 +1689,12 @@
       "Dã ngoại",
       "Miễn phí"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg/960px-UBND_x%C3%A3_%C4%90%E1%BA%A1i_Th%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Beach_in_Tuy_Hoa_1.jpg/960px-Beach_in_Tuy_Hoa_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikimedia Commons (GPS)",
     "gmaps_url": "https://maps.google.com/?q=13.1012,109.3126",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ20",
@@ -1974,7 +1729,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.2915,109.2355",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC15",
@@ -2008,7 +1763,7 @@
     "image_credit": "Wikimedia Commons (GPS)",
     "gmaps_url": "https://maps.google.com/?q=13.103,109.3062",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "DX01",
@@ -2044,7 +1799,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.3485,109.0182",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM001",
@@ -2079,7 +1834,7 @@
     "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.096553,109.32199",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM002",
@@ -2114,7 +1869,7 @@
     "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.115263,109.308042",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM038",
@@ -2149,7 +1904,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.896776,109.451895",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM090",
@@ -2184,42 +1939,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.420807,109.225103",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
-  },
-  {
-    "id": "OSM099",
-    "name": "Núi Đá Bia",
-    "category": "Điểm tham quan",
-    "subcategory": "Điểm tham quan & Check-in",
-    "address": "Tỉnh Phú Yên",
-    "district": "TX. Đông Hòa",
-    "lat": 12.898866,
-    "lng": 109.399423,
-    "rating": 4.4,
-    "review_count": 120,
-    "price_range": "Miễn phí - 50.000 VNĐ",
-    "hours": "06:30 - 18:00",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "Điểm dừng chân đầy cuốn hút tại TX",
-    "highlights": "Điểm dừng chân đầy cuốn hút tại TX. Đông Hòa, mang vẻ đẹp đặc trưng của xứ Hoa Vàng Trên Cỏ Xanh — nơi du khách dễ dàng cảm nhận trọn vẹn thiên nhiên và văn hóa Phú Yên.",
-    "must_try": [
-      "Chụp ảnh check-in toàn cảnh",
-      "Khám phá thiên nhiên TX. Đông Hòa",
-      "Kết hợp thưởng thức đặc sản lân cận"
-    ],
-    "best_time": "06:00 - 09:30 hoặc 15:30 - 17:30 (Nắng dịu, ảnh đẹp)",
-    "tags": [
-      "Đông Hòa",
-      "Thắng cảnh",
-      "Check-in"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/N%C3%BAi_%C4%90%C3%A1_Bia%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG/960px-N%C3%BAi_%C4%90%C3%A1_Bia%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
-    "gmaps_url": "https://maps.google.com/?q=12.898866,109.399423",
-    "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM113",
@@ -2254,7 +1974,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.871245,109.414301",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "TQ04",
@@ -2289,7 +2009,42 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1895,109.2995",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
+    "id": "AC17",
+    "name": "Chợ Tuy Hòa (Chợ Lớn Trung Tâm)",
+    "category": "Ăn chơi & Giải trí",
+    "subcategory": "Chợ truyền thống & Ẩm thực sáng",
+    "address": "Đường Trần Hưng Đạo, Phường 4, TP. Tuy Hòa",
+    "district": "TP. Tuy Hòa",
+    "lat": 13.0892,
+    "lng": 109.3148,
+    "rating": 4.3,
+    "review_count": 1920,
+    "price_range": "15.000 - 200.000 VNĐ",
+    "hours": "05:00 - 18:30",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "Góc chợ sầm uất nhất xứ Nẫu — ăn sáng 15K và mua đặc sản chuẩn gốc",
+    "highlights": "Nơi cảm nhận rõ nhất nhịp sống bản địa Phú Yên: khu ẩm thực bên trong bán đủ bánh bèo, bánh nậm, bún cá, chè truyền thống giá siêu mềm; khu đồ khô bán mực một nắng, chả cá, muối kiến vàng.",
+    "must_try": [
+      "Food tour ăn sáng trong lòng chợ",
+      "Mua chả cá Tuy Hòa & mực một nắng",
+      "Mua bánh tráng Hòa Đa"
+    ],
+    "best_time": "06:30 - 10:30 sáng",
+    "tags": [
+      "Chợ truyền thống",
+      "Food tour",
+      "Đặc sản làm quà"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/HCMC_Binh_Tay.jpg/960px-HCMC_Binh_Tay.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_match": "exact",
+    "image_credit": "Wikipedia (VI)",
+    "gmaps_url": "https://maps.google.com/?q=13.0892,109.3148",
+    "source": "seed_expansion",
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "AC10",
@@ -2323,7 +2078,7 @@
     "image_credit": "Wikimedia Commons (GPS)",
     "gmaps_url": "https://maps.google.com/?q=13.0906,109.3118",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "DX05",
@@ -2352,12 +2107,12 @@
       "Đồng Xuân",
       "Đặc sản"
     ],
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ch%C3%A2u_b%E1%BA%A3n_tri%E1%BB%81u_Nguy%E1%BB%85n_v%E1%BB%81_qu%C3%A1_tr%C3%ACnh_x%C3%A1c_l%E1%BA%ADp_v%C3%A0_th%E1%BB%B1c_thi_ch%E1%BB%A7_quy%E1%BB%81n_c%E1%BB%A7a_Vi%E1%BB%87t_Nam_%C4%91%E1%BB%91i_v%E1%BB%9Bi_qu%E1%BA%A7n_%C4%91%E1%BA%A3o_Ho%C3%A0ng_Sa_-_Ph%C3%BA_Y%C3%AAn_Online_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nh%C3%A0_th%E1%BB%9D_V%C4%A9nh_Tr%E1%BB%8B_6.jpg/960px-Nh%C3%A0_th%E1%BB%9D_V%C4%A9nh_Tr%E1%BB%8B_6.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "exact",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.3688,109.0492",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ23",
@@ -2392,7 +2147,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=12.9238,109.0712",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM008",
@@ -2427,7 +2182,7 @@
     "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.114933,109.30716",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM039",
@@ -2462,7 +2217,7 @@
     "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.549007,109.274575",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "DX07",
@@ -2495,7 +2250,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.3679,109.0474",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "TQ19",
@@ -2530,7 +2285,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0945,109.3142",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH14",
@@ -2565,7 +2320,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1042,109.3072",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS05",
@@ -2595,47 +2350,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1072,109.3031",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "KS06",
-    "name": "Zannier Hotels Bãi San Hô",
-    "category": "Khách sạn / Resort",
-    "subcategory": "Resort siêu sang Ultra-Luxury",
-    "address": "Thôn Hòa Thạnh, Xã Xuân Cảnh, Thị xã Sông Cầu",
-    "district": "TX. Sông Cầu",
-    "lat": 13.5684,
-    "lng": 109.3125,
-    "rating": 4.8,
-    "review_count": 680,
-    "price_range": "9.500.000 - 28.000.000 VNĐ / đêm",
-    "hours": "Lễ tân 24/7",
-    "phone": "+84 257 3830 000",
-    "website": "",
-    "tagline": "Resort siêu sang Ultra-Luxury nổi bật tại TX. Sông Cầu — trải nghiệm không thể bỏ lỡ ở Phú Yên",
-    "highlights": "Khu nghỉ dưỡng biệt lập đẳng cấp hàng đầu châu Á trải dài trên 98ha đồi núi và vịnh biển riêng, biệt thự mái tranh truyền thống độc bản.",
-    "must_try": [
-      "Nghỉ dưỡng tiện nghi & sạch sẽ",
-      "Thuận tiện di chuyển các điểm tham quan",
-      "Đón gió biển / bình minh Phú Yên"
-    ],
-    "best_time": "Quanh năm (Đẹp nhất mùa nắng tháng 2 - tháng 8)",
-    "tags": [
-      "Sông Cầu",
-      "Lưu trú",
-      "Nghỉ dưỡng"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_match": "area",
-    "image_credit": "Wikimedia Commons",
-    "gmaps_url": "https://maps.google.com/?q=13.5684,109.3125",
-    "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF02",
@@ -2670,7 +2390,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1022,109.3095",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS20",
@@ -2700,12 +2420,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1085,109.3134",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_KS04",
@@ -2734,12 +2454,12 @@
       "Gần Tháp Nhạn",
       "Xinh xắn"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0902,109.3096",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF01",
@@ -2774,7 +2494,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1068,109.3039",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_KS01",
@@ -2805,12 +2525,12 @@
       "Boutique",
       "Quốc tế"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1882,109.2988",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS04",
@@ -2840,12 +2560,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0965,109.3204",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH04",
@@ -2880,7 +2600,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.8724,109.4195",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_TQ05",
@@ -2909,12 +2629,82 @@
       "Cung đường đẹp",
       "Đông Hòa"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mui_Dien_Cape.png/1280px-Mui_Dien_Cape.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/V%C5%A9ng_R%C3%B4%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG/960px-V%C5%A9ng_R%C3%B4%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikipedia / Wikimedia",
+    "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.9185,109.424",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
+    "id": "EX_TQ07",
+    "name": "Thác Vực Hòm & Vực Song (Tuy An)",
+    "category": "Điểm tham quan",
+    "subcategory": "Thác đá bazan cột lục giác kỳ vĩ",
+    "address": "Thôn Vĩnh Xuân, Xã An Lĩnh, Huyện Tuy An",
+    "district": "Huyện Tuy An",
+    "lat": 13.2895,
+    "lng": 109.139,
+    "rating": 4.7,
+    "review_count": 480,
+    "price_range": "Miễn phí (Gửi xe 10.000 VNĐ)",
+    "hours": "07:00 - 17:00",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "'Gành Đá Đĩa trên cạn' giữa núi rừng Tuy An với dòng thác cao 20m",
+    "highlights": "Kiệt tác địa chất hiếm có với những cột đá bazan dựng đứng giống hệt Gành Đá Đĩa bao quanh dòng thác đổ trắng xóa xuống hồ nước xanh mát, kết nối liền mạch với Vực Song thơ mộng.",
+    "must_try": [
+      "Chụp ảnh cột đá bazan dựng đứng",
+      "Tắm hồ nước mát dưới chân thác",
+      "Cắm trại picnic bên suối"
+    ],
+    "best_time": "08:00 - 15:00",
+    "tags": [
+      "Thác đá bazan",
+      "Tuy An",
+      "Kỳ quan",
+      "Trekking"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg/960px-G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_match": "area",
+    "image_credit": "Wikimedia Commons",
+    "gmaps_url": "https://maps.google.com/?q=13.2895,109.139",
+    "source": "seed_expansion",
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
+    "id": "EX_TQ13",
+    "name": "Nhà Thờ Bác Hồ (Cao Nguyên Vân Hòa)",
+    "category": "Điểm tham quan",
+    "subcategory": "Di tích lịch sử văn hóa trên cao nguyên",
+    "address": "Thôn Tân Hội, Xã Sơn Hội, Huyện Sơn Hòa",
+    "district": "Huyện Sơn Hòa",
+    "lat": 13.2345,
+    "lng": 109.029,
+    "rating": 4.7,
+    "review_count": 460,
+    "price_range": "Miễn phí",
+    "hours": "07:00 - 17:00",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "Không gian tưởng niệm trang nghiêm giữa rừng cây xanh mát Vân Hòa",
+    "highlights": "Di tích lịch sử cấp quốc gia giàu ý nghĩa được quân dân Phú Yên xây dựng từ năm 1969, khuôn viên rợp bóng cây cổ thụ và hoa sen thanh tịnh.",
+    "must_try": [
+      "Viếng Nhà thờ Bác Hồ",
+      "Dạo khuôn viên vườn cây cao nguyên"
+    ],
+    "best_time": "08:00 - 16:00",
+    "tags": [
+      "Di tích",
+      "Sơn Hòa",
+      "Cao nguyên Vân Hòa"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/N%C3%BAi_%C4%90%C3%A1_Bia%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG/960px-N%C3%BAi_%C4%90%C3%A1_Bia%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_match": "area",
+    "image_credit": "Wikimedia Commons",
+    "gmaps_url": "https://maps.google.com/?q=13.2345,109.029",
+    "source": "seed_expansion",
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_KS03",
@@ -2945,12 +2735,12 @@
       "Sông Cầu",
       "Honeymoon"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.552,109.3045",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS21",
@@ -2980,12 +2770,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0954,109.3112",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_CF01",
@@ -3021,7 +2811,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2268,109.3018",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS23",
@@ -3051,12 +2841,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0985,109.3162",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF19",
@@ -3091,7 +2881,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.8752,109.4165",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF23",
@@ -3126,7 +2916,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0942,109.3128",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH02",
@@ -3161,7 +2951,42 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1121,109.3021",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
+    "id": "EX_TQ09",
+    "name": "Chùa Bảo Lâm Tuy Hòa",
+    "category": "Điểm tham quan",
+    "subcategory": "Ngôi chùa cổ chân núi Chóp Chài",
+    "address": "Thôn Liên Trì, Xã Bình Kiến, TP. Tuy Hòa",
+    "district": "TP. Tuy Hòa",
+    "lat": 13.1282,
+    "lng": 109.2778,
+    "rating": 4.6,
+    "review_count": 870,
+    "price_range": "Miễn phí",
+    "hours": "06:00 - 18:00",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "Cảnh chùa thanh tịnh tựa lưng núi Chóp Chài với tượng Phật trắng cao 18m",
+    "highlights": "Ngôi cổ tự uy nghiêm nằm dưới chân núi Chóp Chài giữa rặng cây xanh mát, nổi bật với tượng Phật Thích Ca trắng tinh khôi tọa trên đài sen nhìn xuống cánh đồng Tuy Hòa bát ngát.",
+    "must_try": [
+      "Chiêm bái tượng Phật trắng uy nghiêm",
+      "Ngắm cảnh đồng lúa & phố Tuy Hòa từ sườn núi"
+    ],
+    "best_time": "06:30 - 10:00 hoặc 15:30 - 17:30",
+    "tags": [
+      "Tâm linh",
+      "Chùa cổ",
+      "Núi Chóp Chài",
+      "Tuy Hòa"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tuy_Ho%C3%A0_beach%2C_Ph%C3%BA_Y%C3%AAn.jpg/960px-Tuy_Ho%C3%A0_beach%2C_Ph%C3%BA_Y%C3%AAn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_match": "area",
+    "image_credit": "Wikimedia Commons",
+    "gmaps_url": "https://maps.google.com/?q=13.1282,109.2778",
+    "source": "seed_expansion",
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS11",
@@ -3191,12 +3016,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.5124,109.2612",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_KS02",
@@ -3225,12 +3050,48 @@
       "Bãi biển riêng",
       "Gia đình"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1385,109.3065",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
+    "id": "EX_TQ06",
+    "name": "Hòn Chùa & Biển Long Thủy",
+    "category": "Điểm tham quan",
+    "subcategory": "Đảo gần bờ & Rạn san hô",
+    "address": "Xã An Phú, TP. Tuy Hòa",
+    "district": "TP. Tuy Hòa",
+    "lat": 13.168,
+    "lng": 109.3395,
+    "rating": 4.6,
+    "review_count": 530,
+    "price_range": "Thuê thuyền từ Long Thủy: 80k - 120k/người",
+    "hours": "07:00 - 17:00",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "Hòn đảo xanh thẫm cách bờ Long Thủy 15 phút cano với rạn san hô 100 ha",
+    "highlights": "Từ bãi biển Long Thủy êm đềm chỉ mất ít phút ra tới đảo Hòn Chùa — nơi có bãi cát trắng mịn, nước trong xanh nhìn thấy cá bơi và những rạn san hô đầy màu sắc.",
+    "must_try": [
+      "Lặn ngắm san hô quanh đảo Hòn Chùa",
+      "Cắm trại dã ngoại trên đảo",
+      "Ăn hải sản làng chài Long Thủy"
+    ],
+    "best_time": "07:30 - 15:00 (Tháng 3 - Tháng 8)",
+    "tags": [
+      "Biển đảo",
+      "San hô",
+      "Long Thủy",
+      "Tuy Hòa"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tuy_Ho%C3%A0_beach%2C_Ph%C3%BA_Y%C3%AAn.jpg/960px-Tuy_Ho%C3%A0_beach%2C_Ph%C3%BA_Y%C3%AAn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_match": "area",
+    "image_credit": "Wikimedia Commons",
+    "gmaps_url": "https://maps.google.com/?q=13.168,109.3395",
+    "source": "seed_expansion",
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH18",
@@ -3265,7 +3126,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.8718,109.4188",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH09",
@@ -3300,7 +3161,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.4555,109.2265",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_CF03",
@@ -3334,7 +3195,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0908,109.314",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF09",
@@ -3369,7 +3230,41 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0924,109.3156",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
+    "id": "EX_TQ12",
+    "name": "Bãi Bàu & Bãi Tràm (Sông Cầu)",
+    "category": "Điểm tham quan",
+    "subcategory": "Vịnh biển cát mịn phía Bắc Phú Yên",
+    "address": "Xã Xuân Hải & Xuân Cảnh, Thị xã Sông Cầu",
+    "district": "TX. Sông Cầu",
+    "lat": 13.588,
+    "lng": 109.293,
+    "rating": 4.6,
+    "review_count": 390,
+    "price_range": "Miễn phí",
+    "hours": "Mở cả ngày",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "Dải biển xanh ngọc bích nằm gọn giữa hai mũi đá vươn ra đại dương",
+    "highlights": "Một trong những bãi tắm trong sạch và yên tĩnh nhất Bắc Phú Yên trên cung đường Quy Nhơn - Sông Cầu, có ghềnh đá đẹp, cát vàng mịn và hải sản tươi ngon ngay ven bãi.",
+    "must_try": [
+      "Tắm biển nước xanh ngọc",
+      "Thưởng thức hải sản tươi bên ghềnh đá"
+    ],
+    "best_time": "07:00 - 11:00 hoặc 15:00 - 17:30",
+    "tags": [
+      "Biển xanh",
+      "Sông Cầu",
+      "Nghỉ dưỡng"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Xuan_Dai_Bay%2C_Phu_Yen%2C_Vietnam.JPG/960px-Xuan_Dai_Bay%2C_Phu_Yen%2C_Vietnam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_match": "area",
+    "image_credit": "Wikimedia Commons",
+    "gmaps_url": "https://maps.google.com/?q=13.588,109.293",
+    "source": "seed_expansion",
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH10",
@@ -3405,7 +3300,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2608,109.0445",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS12",
@@ -3435,12 +3330,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.5932,109.2845",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS22",
@@ -3470,12 +3365,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.3541,109.2952",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF20",
@@ -3510,7 +3405,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.8815,109.4542",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_CF02",
@@ -3544,7 +3439,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1905,109.2982",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF03",
@@ -3579,7 +3474,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1185,109.3045",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF14",
@@ -3614,7 +3509,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0912,109.3185",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "DX04",
@@ -3649,7 +3544,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.3675,109.0485",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_CF04",
@@ -3685,7 +3580,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2545,109.0512",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_KS05",
@@ -3714,12 +3609,12 @@
       "Xóm Rớ",
       "Gần sân bay"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0792,109.3282",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF17",
@@ -3754,7 +3649,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2612,109.2795",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF05",
@@ -3789,7 +3684,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1154,109.3082",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS03",
@@ -3819,12 +3714,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1054,109.3178",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH01",
@@ -3855,12 +3750,12 @@
       "Giá mềm",
       "Tuy Hòa"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/B%C3%A1nh_canh_cua.jpg/960px-B%C3%A1nh_canh_cua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Banh-Canh-Noodle-Soup.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.0994,109.3136",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH06",
@@ -3895,7 +3790,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2595,109.2812",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH12",
@@ -3930,7 +3825,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0895,109.3075",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH05",
@@ -3959,12 +3854,12 @@
       "Đường phố",
       "Giá mềm"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/B%C3%A1nh_x%C3%A8o_1.jpg/960px-B%C3%A1nh_x%C3%A8o_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ho_dau_tieng.jpg/960px-Ho_dau_tieng.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.0872,109.3145",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH02",
@@ -3998,7 +3893,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.089,109.315",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH13",
@@ -4028,12 +3923,12 @@
       "Ẩm thực",
       "Đặc sản"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Banh_hoi.jpg/960px-Banh_hoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Grilled_Swordfish_Cortona_Italy_Sep19_R16_01952.jpg/960px-Grilled_Swordfish_Cortona_Italy_Sep19_R16_01952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "image_match": "area",
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2045,109.2812",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH06",
@@ -4067,7 +3962,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0882,109.3122",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS15",
@@ -4097,12 +3992,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1068,109.3039",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH07",
@@ -4137,7 +4032,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1578,109.3085",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF08",
@@ -4172,7 +4067,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1125,109.3138",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH19",
@@ -4207,7 +4102,42 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0952,109.3085",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
+    "id": "EX_TQ10",
+    "name": "Đập Tam Giang (Tuy An)",
+    "category": "Điểm tham quan",
+    "subcategory": "Thác tràn dòng sông Cái & Check-in mộc mạc",
+    "address": "Xã An Thạch & An Dân, Huyện Tuy An",
+    "district": "Huyện Tuy An",
+    "lat": 13.2798,
+    "lng": 109.2202,
+    "rating": 4.5,
+    "review_count": 410,
+    "price_range": "Miễn phí",
+    "hours": "Mở cả ngày",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "Bức rèm nước bạc trên sông Cái cách Nhà thờ Mằng Lăng vài phút chạy xe",
+    "highlights": "Con đập tràn dài hơn 1km tạo nên màn nước trắng xóa cực kỳ ăn ảnh, nơi người dân địa phương quăng chài thả lưới trong ánh nắng chiều vàng óng.",
+    "must_try": [
+      "Chụp ảnh đập tràn & thuyền chài",
+      "Kết hợp tham quan Nhà thờ Mằng Lăng ngay gần đó"
+    ],
+    "best_time": "06:30 - 09:00 hoặc 16:00 - 17:30",
+    "tags": [
+      "Đập tràn",
+      "Sông nước",
+      "Tuy An",
+      "Nhiếp ảnh"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg/960px-G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_match": "area",
+    "image_credit": "Wikimedia Commons",
+    "gmaps_url": "https://maps.google.com/?q=13.2798,109.2202",
+    "source": "seed_expansion",
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS24",
@@ -4237,12 +4167,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1925,109.2965",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF12",
@@ -4277,7 +4207,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1025,109.3115",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF15",
@@ -4312,7 +4242,42 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0968,109.3142",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
+    "id": "EX_TQ08",
+    "name": "Di Tích Quốc Gia Địa Đạo Gò Thì Thùng",
+    "category": "Điểm tham quan",
+    "subcategory": "Di tích lịch sử & Trường đua ngựa truyền thống",
+    "address": "Xã An Xuân, Huyện Tuy An",
+    "district": "Huyện Tuy An",
+    "lat": 13.2495,
+    "lng": 109.1685,
+    "rating": 4.5,
+    "review_count": 310,
+    "price_range": "Miễn phí",
+    "hours": "07:00 - 17:00",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "Một trong ba địa đạo lớn nhất Việt Nam và vùng cao nguyên lộng gió",
+    "highlights": "Hệ thống địa đạo dài gần 2km đào xuyên lòng đất đỏ bazan từ năm 1964, đồng thời là nơi diễn ra lễ hội đua ngựa Gò Thì Thùng nức tiếng vào mùng 9 Tết hàng năm.",
+    "must_try": [
+      "Tham quan lòng địa đạo lịch sử",
+      "Ngắm đồi xanh cao nguyên An Xuân"
+    ],
+    "best_time": "08:00 - 16:00 (Đặc biệt mùng 9 Tết có hội đua ngựa)",
+    "tags": [
+      "Di tích lịch sử",
+      "Địa đạo",
+      "Tuy An",
+      "Lễ hội"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg/960px-G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_match": "area",
+    "image_credit": "Wikimedia Commons",
+    "gmaps_url": "https://maps.google.com/?q=13.2495,109.1685",
+    "source": "seed_expansion",
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_TQ14",
@@ -4347,7 +4312,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2038,109.2765",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "SH05",
@@ -4382,7 +4347,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.9895,108.9065",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF22",
@@ -4417,7 +4382,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2582,109.0415",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_CF05",
@@ -4451,7 +4416,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.4578,109.2248",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_TQ15",
@@ -4485,7 +4450,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2985,109.188",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH05",
@@ -4520,7 +4485,42 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2642,109.2785",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
+  },
+  {
+    "id": "TQ13",
+    "name": "Cầu gỗ Ông Cọp (Cầu Miếu Ông Cọp)",
+    "category": "Điểm tham quan",
+    "subcategory": "Cầu gỗ dài nhất Việt Nam",
+    "address": "Xã An Ninh Tây, Huyện Tuy An",
+    "district": "Huyện Tuy An",
+    "lat": 13.3283,
+    "lng": 109.2319,
+    "rating": 4.4,
+    "review_count": 1650,
+    "price_range": "5.000 VNĐ / xe máy, 1.000 VNĐ / người đi bộ",
+    "hours": "Mở cả ngày",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "Cầu gỗ dài nhất Việt Nam nổi bật tại Huyện Tuy An — trải nghiệm không thể bỏ lỡ ở Phú Yên",
+    "highlights": "Cây cầu gỗ dài nhất Việt Nam (khoảng 800m) bắc qua hạ lưu sông Bình Bá, điểm chụp ảnh mộc mạc và lối tắt tiện lợi đi Gành Đá Đĩa.",
+    "must_try": [
+      "Chụp ảnh check-in toàn cảnh",
+      "Khám phá thiên nhiên Huyện Tuy An",
+      "Kết hợp thưởng thức đặc sản lân cận"
+    ],
+    "best_time": "06:00 - 09:30 hoặc 15:30 - 17:30 (Nắng dịu, ảnh đẹp)",
+    "tags": [
+      "Tuy An",
+      "Thắng cảnh",
+      "Check-in"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg/960px-G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_match": "area",
+    "image_credit": "Wikimedia Commons",
+    "gmaps_url": "https://maps.google.com/?q=13.3283,109.2319",
+    "source": "curated",
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF07",
@@ -4555,7 +4555,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0935,109.3125",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH03",
@@ -4589,7 +4589,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0918,109.3152",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH09",
@@ -4619,12 +4619,12 @@
       "Ẩm thực",
       "Đặc sản"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/B%C3%A1nh_x%C3%A8o_1.jpg/960px-B%C3%A1nh_x%C3%A8o_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ho_dau_tieng.jpg/960px-Ho_dau_tieng.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.0915,109.3164",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH21",
@@ -4659,7 +4659,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1312,109.2745",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF25",
@@ -4694,7 +4694,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1042,109.3148",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH08",
@@ -4729,7 +4729,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.084,109.3188",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS13",
@@ -4759,12 +4759,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1192,109.3101",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH25",
@@ -4799,7 +4799,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.5135,109.2635",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS17",
@@ -4829,12 +4829,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1145,109.3121",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH11",
@@ -4868,7 +4868,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0955,109.212",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_NH12",
@@ -4903,7 +4903,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.9785,109.1985",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "EX_TQ11",
@@ -4938,7 +4938,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0772,109.2975",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF18",
@@ -4973,7 +4973,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.2245,109.3025",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "SH06",
@@ -5007,7 +5007,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.9912,108.9042",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "DX06",
@@ -5041,7 +5041,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.3668,109.0455",
     "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM009",
@@ -5076,7 +5076,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.093341,109.306767",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM012",
@@ -5111,7 +5111,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.108199,109.313162",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM013",
@@ -5146,7 +5146,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.101254,109.308816",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM016",
@@ -5181,7 +5181,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.075489,109.224799",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM017",
@@ -5211,12 +5211,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/ICPhuYen04.jpg/960px-ICPhuYen04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.3818,109.105992",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM019",
@@ -5251,7 +5251,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.111496,109.310661",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM020",
@@ -5286,7 +5286,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.082314,109.301598",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM021",
@@ -5321,7 +5321,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.247942,109.11749",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM024",
@@ -5356,7 +5356,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.284328,109.25531",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM026",
@@ -5391,7 +5391,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.48878,109.17851",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM028",
@@ -5426,7 +5426,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.332344,109.217802",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM030",
@@ -5461,7 +5461,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0795,109.300305",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM031",
@@ -5496,7 +5496,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.413096,109.299824",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM032",
@@ -5531,7 +5531,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.190636,109.302014",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM033",
@@ -5566,7 +5566,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.288431,109.296713",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM034",
@@ -5601,7 +5601,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.826766,109.358616",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM036",
@@ -5636,7 +5636,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.924439,109.438072",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM037",
@@ -5671,7 +5671,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.274434,109.309042",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM040",
@@ -5706,7 +5706,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.380983,109.244876",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM041",
@@ -5741,7 +5741,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.458625,109.31986",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM042",
@@ -5776,7 +5776,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.094728,109.302348",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM043",
@@ -5811,7 +5811,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.071712,109.337924",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM044",
@@ -5846,7 +5846,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.102486,109.31116",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM046",
@@ -5881,7 +5881,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.306596,109.212945",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM047",
@@ -5916,7 +5916,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.204817,109.277622",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM048",
@@ -5951,7 +5951,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.32308,109.213166",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM049",
@@ -5986,7 +5986,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.102353,109.311813",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM050",
@@ -6021,7 +6021,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.047796,108.975464",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM051",
@@ -6056,7 +6056,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.087593,109.308358",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM052",
@@ -6091,7 +6091,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.445511,109.291161",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM053",
@@ -6126,7 +6126,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.580749,109.200301",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM054",
@@ -6161,7 +6161,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.164322,109.131119",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM056",
@@ -6196,7 +6196,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.117145,109.306792",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM058",
@@ -6231,7 +6231,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.380295,109.281175",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM060",
@@ -6266,7 +6266,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.993721,109.330517",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM061",
@@ -6301,7 +6301,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.022073,109.208128",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM062",
@@ -6336,7 +6336,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.052438,108.974538",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM065",
@@ -6371,7 +6371,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.078347,109.21759",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM066",
@@ -6406,7 +6406,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.877397,109.419396",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM067",
@@ -6441,7 +6441,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.490249,109.247876",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM068",
@@ -6476,7 +6476,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.076029,109.333881",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM069",
@@ -6511,7 +6511,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.018541,109.209149",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM070",
@@ -6546,7 +6546,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.069775,109.099753",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM071",
@@ -6581,7 +6581,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.095251,109.311681",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM072",
@@ -6616,7 +6616,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.093726,109.312678",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM073",
@@ -6646,12 +6646,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/ICPhuYen04.jpg/960px-ICPhuYen04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.430845,109.027411",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM074",
@@ -6686,7 +6686,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.281061,109.335053",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM075",
@@ -6721,7 +6721,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.814312,109.229454",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM076",
@@ -6756,7 +6756,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.428688,109.281306",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM077",
@@ -6786,12 +6786,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Pseudopartula_khoai_%28MNHN-IM-2000-37361%29.jpeg/960px-Pseudopartula_khoai_%28MNHN-IM-2000-37361%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.063808,108.892144",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM078",
@@ -6821,12 +6821,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/ICPhuYen04.jpg/960px-ICPhuYen04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.301054,108.971125",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM079",
@@ -6861,7 +6861,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.174213,109.037279",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM080",
@@ -6896,7 +6896,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.17339,109.283705",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM081",
@@ -6931,7 +6931,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.082525,109.295057",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM083",
@@ -6966,7 +6966,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.40843,109.214224",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM085",
@@ -7001,7 +7001,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.226646,109.304734",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM086",
@@ -7036,7 +7036,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.897636,109.458362",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM087",
@@ -7071,7 +7071,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.157987,109.292198",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM088",
@@ -7106,7 +7106,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.580884,109.199309",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM089",
@@ -7141,7 +7141,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.876777,109.422056",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM091",
@@ -7176,7 +7176,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.113073,109.272956",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM092",
@@ -7206,12 +7206,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Pseudopartula_khoai_%28MNHN-IM-2000-37361%29.jpeg/960px-Pseudopartula_khoai_%28MNHN-IM-2000-37361%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=12.874997,108.815138",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM093",
@@ -7241,12 +7241,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Pseudopartula_khoai_%28MNHN-IM-2000-37361%29.jpeg/960px-Pseudopartula_khoai_%28MNHN-IM-2000-37361%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=12.814887,108.881839",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM094",
@@ -7276,12 +7276,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Pseudopartula_khoai_%28MNHN-IM-2000-37361%29.jpeg/960px-Pseudopartula_khoai_%28MNHN-IM-2000-37361%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=12.857599,108.767663",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM095",
@@ -7311,12 +7311,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/ICPhuYen04.jpg/960px-ICPhuYen04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.336367,108.827411",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM096",
@@ -7351,7 +7351,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.450868,109.146359",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM097",
@@ -7386,7 +7386,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.875927,109.446208",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM098",
@@ -7421,7 +7421,42 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.815824,109.314952",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
+  },
+  {
+    "id": "OSM099",
+    "name": "Núi Đá Bia",
+    "category": "Điểm tham quan",
+    "subcategory": "Điểm tham quan & Check-in",
+    "address": "Tỉnh Phú Yên",
+    "district": "TX. Đông Hòa",
+    "lat": 12.898866,
+    "lng": 109.399423,
+    "rating": 4.4,
+    "review_count": 120,
+    "price_range": "Miễn phí - 50.000 VNĐ",
+    "hours": "06:30 - 18:00",
+    "phone": "Đang cập nhật",
+    "website": "",
+    "tagline": "Điểm dừng chân đầy cuốn hút tại TX",
+    "highlights": "Điểm dừng chân đầy cuốn hút tại TX. Đông Hòa, mang vẻ đẹp đặc trưng của xứ Hoa Vàng Trên Cỏ Xanh — nơi du khách dễ dàng cảm nhận trọn vẹn thiên nhiên và văn hóa Phú Yên.",
+    "must_try": [
+      "Chụp ảnh check-in toàn cảnh",
+      "Khám phá thiên nhiên TX. Đông Hòa",
+      "Kết hợp thưởng thức đặc sản lân cận"
+    ],
+    "best_time": "06:00 - 09:30 hoặc 15:30 - 17:30 (Nắng dịu, ảnh đẹp)",
+    "tags": [
+      "Đông Hòa",
+      "Thắng cảnh",
+      "Check-in"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/V%C5%A9ng_R%C3%B4%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG/960px-V%C5%A9ng_R%C3%B4%2C_ph%C3%ADa_nam_Ph%C3%BA_Y%C3%AAn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_match": "area",
+    "image_credit": "Wikimedia Commons",
+    "gmaps_url": "https://maps.google.com/?q=12.898866,109.399423",
+    "source": "osm_overpass",
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM100",
@@ -7456,7 +7491,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.186656,109.301068",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM101",
@@ -7491,7 +7526,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.991408,109.329371",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM102",
@@ -7526,7 +7561,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.928196,109.430726",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM103",
@@ -7561,7 +7596,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.451202,109.220514",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM104",
@@ -7591,12 +7626,12 @@
       "Thắng cảnh",
       "Check-in"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/ICPhuYen04.jpg/960px-ICPhuYen04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mui_Dai_Lanh_PhuYen.jpg/960px-Mui_Dai_Lanh_PhuYen.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.464156,108.923391",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM105",
@@ -7631,7 +7666,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.05239,109.092231",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM106",
@@ -7666,7 +7701,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.116316,109.307256",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM107",
@@ -7701,7 +7736,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.096912,109.322201",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM108",
@@ -7736,7 +7771,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.574184,109.232488",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM109",
@@ -7771,7 +7806,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.307189,109.214245",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM110",
@@ -7806,7 +7841,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.990861,109.328636",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM111",
@@ -7841,7 +7876,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.505599,109.288229",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM112",
@@ -7876,7 +7911,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.866071,109.423608",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM114",
@@ -7911,7 +7946,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.359607,109.241272",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM115",
@@ -7946,7 +7981,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.938846,109.259096",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM116",
@@ -7981,7 +8016,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.410531,109.213253",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM117",
@@ -8016,7 +8051,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.080345,109.300364",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM118",
@@ -8051,7 +8086,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.873697,109.397533",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM119",
@@ -8086,7 +8121,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.625206,109.2149",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM120",
@@ -8121,7 +8156,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.268567,109.251362",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM121",
@@ -8156,7 +8191,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.091504,109.237218",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "NH15",
@@ -8191,42 +8226,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1015,109.3092",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
-  },
-  {
-    "id": "AC17",
-    "name": "Chợ Tuy Hòa (Chợ Lớn Trung Tâm)",
-    "category": "Ăn chơi & Giải trí",
-    "subcategory": "Chợ truyền thống & Ẩm thực sáng",
-    "address": "Đường Trần Hưng Đạo, Phường 4, TP. Tuy Hòa",
-    "district": "TP. Tuy Hòa",
-    "lat": 13.0892,
-    "lng": 109.3148,
-    "rating": 4.3,
-    "review_count": 1920,
-    "price_range": "15.000 - 200.000 VNĐ",
-    "hours": "05:00 - 18:30",
-    "phone": "Đang cập nhật",
-    "website": "",
-    "tagline": "Góc chợ sầm uất nhất xứ Nẫu — ăn sáng 15K và mua đặc sản chuẩn gốc",
-    "highlights": "Nơi cảm nhận rõ nhất nhịp sống bản địa Phú Yên: khu ẩm thực bên trong bán đủ bánh bèo, bánh nậm, bún cá, chè truyền thống giá siêu mềm; khu đồ khô bán mực một nắng, chả cá, muối kiến vàng.",
-    "must_try": [
-      "Food tour ăn sáng trong lòng chợ",
-      "Mua chả cá Tuy Hòa & mực một nắng",
-      "Mua bánh tráng Hòa Đa"
-    ],
-    "best_time": "06:30 - 10:30 sáng",
-    "tags": [
-      "Chợ truyền thống",
-      "Food tour",
-      "Đặc sản làm quà"
-    ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tuy_Ho%C3%A0_beach%2C_Ph%C3%BA_Y%C3%AAn.jpg/960px-Tuy_Ho%C3%A0_beach%2C_Ph%C3%BA_Y%C3%AAn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_match": "area",
-    "image_credit": "Wikimedia Commons",
-    "gmaps_url": "https://maps.google.com/?q=13.0892,109.3148",
-    "source": "seed_expansion",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS07",
@@ -8256,12 +8256,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0865,109.3021",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH11",
@@ -8291,12 +8291,12 @@
       "Ẩm thực",
       "Đặc sản"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/B%C3%A1nh_canh_cua.jpg/960px-B%C3%A1nh_canh_cua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Banh-Canh-Noodle-Soup.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.0875,109.3112",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF24",
@@ -8331,7 +8331,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0975,109.3082",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH10",
@@ -8366,7 +8366,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0845,109.3142",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH22",
@@ -8401,7 +8401,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.1058,109.3132",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH24",
@@ -8436,7 +8436,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0928,109.3105",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS14",
@@ -8466,12 +8466,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1034,109.3056",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF21",
@@ -8506,7 +8506,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1015,109.3205",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS25",
@@ -8536,12 +8536,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1235,109.3092",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS08",
@@ -8571,12 +8571,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0975,109.3182",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF16",
@@ -8611,7 +8611,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.3505,109.2968",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM003",
@@ -8646,7 +8646,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.093458,109.306396",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM004",
@@ -8676,12 +8676,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.142237,109.281487",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM005",
@@ -8716,7 +8716,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.82219,109.356509",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM006",
@@ -8746,12 +8746,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.141788,109.281721",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM007",
@@ -8781,12 +8781,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.506834,109.289115",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM010",
@@ -8821,7 +8821,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.085553,109.300236",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM011",
@@ -8856,7 +8856,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.098206,109.317259",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM014",
@@ -8891,7 +8891,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.090557,109.305389",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM015",
@@ -8926,7 +8926,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.112263,109.299498",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM018",
@@ -8961,7 +8961,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.102146,109.315788",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM022",
@@ -8996,7 +8996,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.079383,109.299055",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM023",
@@ -9026,12 +9026,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.084677,109.302612",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM025",
@@ -9061,12 +9061,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.099358,109.316135",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM027",
@@ -9101,7 +9101,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.995846,109.238656",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM029",
@@ -9131,12 +9131,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.097378,109.311467",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM035",
@@ -9171,7 +9171,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.101651,109.311691",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM045",
@@ -9206,7 +9206,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.108612,109.312964",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM055",
@@ -9236,12 +9236,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.095979,109.314725",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM057",
@@ -9276,7 +9276,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.089136,109.303324",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM059",
@@ -9311,7 +9311,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.370574,109.113908",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM063",
@@ -9346,7 +9346,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.227218,109.262429",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM064",
@@ -9381,7 +9381,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.105997,109.314684",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM082",
@@ -9411,12 +9411,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.092488,109.313297",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "OSM084",
@@ -9451,7 +9451,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.094283,109.310397",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM122",
@@ -9486,7 +9486,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.085651,109.306196",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM123",
@@ -9521,7 +9521,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.087921,109.316446",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM124",
@@ -9556,7 +9556,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.09192,109.298441",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM125",
@@ -9586,12 +9586,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.117564,109.295308",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM126",
@@ -9626,7 +9626,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.089225,109.299808",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM127",
@@ -9661,7 +9661,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.089299,109.299948",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM128",
@@ -9696,7 +9696,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.089747,109.30971",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM129",
@@ -9731,7 +9731,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.089264,109.316045",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM130",
@@ -9766,7 +9766,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.101089,109.311997",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM131",
@@ -9801,7 +9801,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.084121,109.302343",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM132",
@@ -9831,12 +9831,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.099922,109.307278",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM133",
@@ -9871,7 +9871,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.08287,109.29996",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM134",
@@ -9906,7 +9906,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.094769,109.314763",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM135",
@@ -9936,12 +9936,12 @@
       "Ẩm thực",
       "Đặc sản"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/B%C3%A1nh_x%C3%A8o_1.jpg/960px-B%C3%A1nh_x%C3%A8o_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ho_dau_tieng.jpg/960px-Ho_dau_tieng.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.093458,109.309457",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM136",
@@ -9971,12 +9971,12 @@
       "Ẩm thực",
       "Đặc sản"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/B%C3%A1nh_canh_cua.jpg/960px-B%C3%A1nh_canh_cua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Banh-Canh-Noodle-Soup.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.09714,109.316002",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM137",
@@ -10011,7 +10011,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.204488,109.277804",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM138",
@@ -10046,7 +10046,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.244773,109.292103",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM139",
@@ -10081,7 +10081,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.08955,109.319919",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM140",
@@ -10111,12 +10111,12 @@
       "Ẩm thực",
       "Đặc sản"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Banh_hoi.jpg/960px-Banh_hoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Grilled_Swordfish_Cortona_Italy_Sep19_R16_01952.jpg/960px-Grilled_Swordfish_Cortona_Italy_Sep19_R16_01952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "image_match": "area",
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.324179,109.210266",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM141",
@@ -10151,7 +10151,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.084605,109.302731",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM142",
@@ -10186,7 +10186,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.091559,109.306318",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM143",
@@ -10216,12 +10216,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.103043,109.31327",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM144",
@@ -10256,7 +10256,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.975535,109.065848",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM145",
@@ -10291,7 +10291,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.994805,108.869411",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM146",
@@ -10326,7 +10326,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.983398,108.779309",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM147",
@@ -10361,7 +10361,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.993708,108.885111",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM148",
@@ -10396,7 +10396,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.947111,108.950969",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM149",
@@ -10431,7 +10431,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.038372,109.239263",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM150",
@@ -10466,7 +10466,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.096,109.312195",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM151",
@@ -10496,12 +10496,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.294516,109.228241",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM152",
@@ -10531,12 +10531,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.296157,109.233393",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM153",
@@ -10566,12 +10566,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.113247,109.299299",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM154",
@@ -10601,12 +10601,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.118145,109.295606",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM155",
@@ -10636,12 +10636,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.102176,109.307976",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM156",
@@ -10671,12 +10671,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.387749,109.226321",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM157",
@@ -10706,12 +10706,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.461685,109.222273",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM158",
@@ -10741,12 +10741,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.100157,109.307777",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM159",
@@ -10776,12 +10776,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.462102,109.224667",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM160",
@@ -10811,12 +10811,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.095656,109.314138",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM161",
@@ -10846,12 +10846,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.100045,109.318372",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM162",
@@ -10881,12 +10881,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=12.999319,109.378644",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM163",
@@ -10921,7 +10921,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.096146,109.312164",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM164",
@@ -10951,12 +10951,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.4044,109.216198",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM165",
@@ -10986,12 +10986,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.096336,109.312194",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM166",
@@ -11026,7 +11026,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.937807,108.942968",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM167",
@@ -11056,12 +11056,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.093358,109.290465",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM168",
@@ -11091,12 +11091,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/V%C5%A9_Ng%E1%BB%8Dc_T%C3%BA.jpg/960px-V%C5%A9_Ng%E1%BB%8Dc_T%C3%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "image_match": "area",
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.366645,109.125993",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM169",
@@ -11126,12 +11126,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.405045,109.212581",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM170",
@@ -11161,12 +11161,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.323944,109.21091",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM171",
@@ -11196,12 +11196,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.310847,109.215905",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM172",
@@ -11231,12 +11231,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.083919,108.958262",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM173",
@@ -11266,12 +11266,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.206466,108.702365",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM174",
@@ -11301,12 +11301,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.098478,109.306651",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM175",
@@ -11336,12 +11336,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.111772,109.29867",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM176",
@@ -11376,7 +11376,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.642246,109.214257",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM177",
@@ -11406,12 +11406,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=12.83487,109.362075",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM178",
@@ -11446,7 +11446,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.057778,109.31916",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM179",
@@ -11481,7 +11481,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.884877,109.39392",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM180",
@@ -11511,12 +11511,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://www.zannierhotels.com/wp-content/uploads/2026/01/Zannier-Bai-San-Ho-Beach-Pool-Villa-Exterior-1-©️-Frederik-Wissink-for-Zannier-Hotels-scaled.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.46644,109.228238",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM181",
@@ -11551,7 +11551,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.979733,108.766189",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM182",
@@ -11586,7 +11586,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.322438,109.213709",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:07Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM183",
@@ -11621,7 +11621,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.284698,109.29081",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM184",
@@ -11651,12 +11651,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1692,109.282951",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM185",
@@ -11691,7 +11691,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.251851,109.293424",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM186",
@@ -11721,12 +11721,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.039268,109.311939",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM187",
@@ -11756,12 +11756,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.10003,109.30684",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM188",
@@ -11791,12 +11791,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.138529,109.285456",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM189",
@@ -11826,12 +11826,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.330743,109.208411",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM190",
@@ -11861,12 +11861,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.100811,109.306913",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM191",
@@ -11901,7 +11901,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.100897,109.307748",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM192",
@@ -11931,12 +11931,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=12.801124,109.32581",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM193",
@@ -11971,7 +11971,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=12.922821,108.806647",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "OSM194",
@@ -12006,7 +12006,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.351868,109.253734",
     "source": "osm_overpass",
-    "updated_at": "2026-12-12T02:22:08Z"
+    "updated_at": "2026-12-14T16:36:47Z"
   },
   {
     "id": "NH07",
@@ -12041,7 +12041,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0885,109.3152",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS09",
@@ -12071,12 +12071,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0982,109.3089",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS10",
@@ -12106,12 +12106,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0892,109.3125",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH20",
@@ -12146,7 +12146,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0832,109.3195",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF13",
@@ -12181,7 +12181,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1085,109.3168",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF11",
@@ -12216,7 +12216,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1005,109.3085",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS18",
@@ -12246,12 +12246,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.1012,109.3195",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF04",
@@ -12286,7 +12286,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1035,109.3105",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH08",
@@ -12321,7 +12321,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0898,109.3138",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS16",
@@ -12351,12 +12351,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0991,109.3082",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH23",
@@ -12391,7 +12391,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1095,109.3162",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF06",
@@ -12426,7 +12426,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1045,109.3052",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "KS19",
@@ -12456,12 +12456,12 @@
       "Lưu trú",
       "Nghỉ dưỡng"
     ],
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg/960px-Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "https://rosaalbaresort.com/wp-content/uploads/2022/05/Rosa-Alba_Flycam_14-min.jpg",
     "image_match": "area",
-    "image_credit": "Wikimedia Commons",
+    "image_credit": "Website chính thức",
     "gmaps_url": "https://maps.google.com/?q=13.0912,109.3145",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "CF10",
@@ -12496,7 +12496,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0988,109.3155",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH01",
@@ -12531,7 +12531,7 @@
     "image_credit": "Wikipedia (VI)",
     "gmaps_url": "https://maps.google.com/?q=13.1052,109.3135",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH03",
@@ -12566,7 +12566,7 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.1082,109.3038",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   },
   {
     "id": "NH16",
@@ -12601,6 +12601,6 @@
     "image_credit": "Wikimedia Commons",
     "gmaps_url": "https://maps.google.com/?q=13.0978,109.3052",
     "source": "curated",
-    "updated_at": "2026-12-12T02:22:06Z"
+    "updated_at": "2026-12-14T16:36:46Z"
   }
 ]

@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-12T02:22:27Z",
-  "duration_seconds": 42.5,
+  "updated_at": "2026-12-14T16:37:04Z",
+  "duration_seconds": 40.0,
   "total_places": 360,
   "by_category": {
+    "Khách sạn / Resort": 75,
     "Ăn chơi & Giải trí": 48,
     "Điểm tham quan": 112,
-    "Khách sạn / Resort": 75,
     "Nhà hàng / Quán ăn": 71,
     "Cà phê": 54
   },
   "by_district": {
+    "TX. Sông Cầu": 38,
     "TX. Đông Hòa": 34,
     "Huyện Tuy An": 55,
     "TP. Tuy Hòa": 174,
-    "TX. Sông Cầu": 38,
-    "Huyện Sơn Hòa": 11,
     "Huyện Sông Hinh": 17,
+    "Huyện Sơn Hòa": 11,
     "Huyện Phú Hòa": 11,
     "Huyện Đồng Xuân": 14,
     "Huyện Tây Hòa": 6
   },
   "by_source": {
-    "seed_expansion": 66,
     "curated": 100,
+    "seed_expansion": 66,
     "osm_overpass": 194
   },
   "photos": {
-    "exact_verified": 72,
-    "area_verified": 288,
+    "exact_verified": 65,
+    "area_verified": 295,
     "none": 0,
-    "unique_verified_urls": 54,
-    "removed_broken_urls": 2
+    "unique_verified_urls": 50,
+    "removed_broken_urls": 0
   },
   "engines": [
     "Curated Phú Yên Base + Expansion",
