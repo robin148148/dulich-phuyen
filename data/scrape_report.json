@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T16:37:04Z",
-  "duration_seconds": 40.0,
+  "updated_at": "2026-12-21T08:07:01Z",
+  "duration_seconds": 104.0,
   "total_places": 360,
   "by_category": {
     "Khách sạn / Resort": 75,
@@ -14,11 +14,11 @@
     "TX. Đông Hòa": 34,
     "Huyện Tuy An": 55,
     "TP. Tuy Hòa": 174,
-    "Huyện Sông Hinh": 17,
-    "Huyện Sơn Hòa": 11,
     "Huyện Phú Hòa": 11,
-    "Huyện Đồng Xuân": 14,
-    "Huyện Tây Hòa": 6
+    "Huyện Sơn Hòa": 11,
+    "Huyện Tây Hòa": 6,
+    "Huyện Sông Hinh": 17,
+    "Huyện Đồng Xuân": 14
   },
   "by_source": {
     "curated": 100,
@@ -26,10 +26,10 @@
     "osm_overpass": 194
   },
   "photos": {
-    "exact_verified": 65,
-    "area_verified": 295,
-    "none": 0,
-    "unique_verified_urls": 50,
+    "exact_verified": 46,
+    "area_verified": 260,
+    "none": 54,
+    "unique_verified_urls": 41,
     "removed_broken_urls": 0
   },
   "engines": [
