@@ -1,0 +1,676 @@
+/* ==========================================================================
+   Phú Yên Atlas — Hướng Dẫn Viên Du Lịch Giọng Nói (Avatar Lip-Sync)
+   Thiết kế độ tương phản cao, chữ rõ, nút chạm lớn (>= 48px) cho người dùng
+   trên cả máy tính và điện thoại.
+   ========================================================================== */
+
+.header-pill-btn.py-guide-header-btn {
+  background: #D97706;
+  border-color: #F59E0B;
+  color: #FFFFFF;
+  font-weight: 700;
+  box-shadow: 0 2px 10px rgba(217, 119, 6, 0.35);
+}
+
+.header-pill-btn.py-guide-header-btn:hover {
+  background: #B45309;
+  border-color: #FBBF24;
+}
+
+.py-guide-header-label-short {
+  display: none;
+}
+
+/* Nút nổi góc dưới-phải trên Desktop (ẩn trên mobile để tránh che carousel) */
+.py-guide-fab {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1080;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 0 22px;
+  border: 2px solid #FDE68A;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0B3D4C 0%, #0E7490 100%);
+  color: #FFFFFF;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(11, 61, 76, 0.38);
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.py-guide-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(11, 61, 76, 0.48);
+  background: linear-gradient(135deg, #092F3B 0%, #0C647D 100%);
+}
+
+.py-guide-fab-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #F59E0B;
+  color: #0B2530;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+/* Tab thứ 5 trên mobile nav */
+.nav-tab.py-guide-nav-tab {
+  color: #B45309;
+  font-weight: 700;
+}
+
+.nav-tab.py-guide-nav-tab.active {
+  color: #92400E;
+}
+
+.nav-tab.py-guide-nav-tab.active::before {
+  background: #D97706;
+}
+
+/* Nền mờ & Ngăn kéo chính */
+.py-guide-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1290;
+  background: rgba(7, 29, 38, 0.56);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 220ms ease, visibility 220ms ease;
+}
+
+.py-guide-backdrop.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.py-guide-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1300;
+  width: min(460px, 100vw);
+  display: flex;
+  flex-direction: column;
+  background: #F8FAFC;
+  color: #0F172A;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  box-shadow: -12px 0 36px rgba(11, 61, 76, 0.28);
+  transform: translateX(100%);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.py-guide-drawer.open {
+  transform: translateX(0);
+}
+
+/* Thanh tiêu đề ngăn kéo */
+.py-guide-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #0B3D4C;
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.py-guide-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.py-guide-avatar-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #F59E0B;
+  color: #0B2530;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.py-guide-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #FFFFFF;
+}
+
+.py-guide-status-line {
+  font-size: 13.5px;
+  color: #BAE6FD;
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+.py-guide-close-btn {
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.py-guide-close-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+/* Nội dung cuộn */
+.py-guide-body {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 14px 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Khung video 2 lớp Zero-Flash Crossfade */
+.py-guide-stage-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.py-guide-stage {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #0B3D4C;
+  border: 3px solid #0E7490;
+  box-shadow: 0 8px 22px rgba(11, 61, 76, 0.2);
+}
+
+.py-guide-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  display: block;
+}
+
+.py-guide-video-base {
+  z-index: 1;
+}
+
+.py-guide-video-live {
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 200ms ease;
+  background: #0B3D4C;
+}
+
+.py-guide-video-live.is-visible {
+  opacity: 1;
+}
+
+/* Chỉ báo gọn trên khung video */
+.py-guide-stage-pill {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  z-index: 4;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(11, 61, 76, 0.88);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.py-guide-stage-pill.is-live {
+  background: rgba(4, 120, 87, 0.94);
+  border-color: #6EE7B7;
+}
+
+.py-guide-stage-pill.is-audio {
+  background: rgba(180, 83, 9, 0.94);
+  border-color: #FDE68A;
+}
+
+.py-guide-idle-pill {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  z-index: 4;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: rgba(185, 28, 28, 0.94);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+  display: none;
+}
+
+.py-guide-idle-pill.visible {
+  display: inline-flex;
+  align-items: center;
+}
+
+.py-guide-unlock-btn {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 5;
+  min-height: 48px;
+  padding: 0 20px;
+  border: 2px solid #FDE68A;
+  border-radius: 999px;
+  background: #D97706;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  display: none;
+}
+
+.py-guide-unlock-btn.visible {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Phụ đề lời nói trực tiếp */
+.py-guide-caption {
+  background: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  border-left: 5px solid #0E7490;
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: #0F172A;
+  font-weight: 500;
+  display: none;
+}
+
+.py-guide-caption.visible {
+  display: block;
+}
+
+/* Hàng nút điều khiển chính */
+.py-guide-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.py-guide-btn-primary {
+  flex: 1;
+  min-height: 52px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0E7490 0%, #0B3D4C 100%);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 14px rgba(11, 61, 76, 0.28);
+}
+
+.py-guide-btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0C647D 0%, #092F3B 100%);
+}
+
+.py-guide-btn-primary.is-stop {
+  background: linear-gradient(135deg, #DC2626 0%, #991B1B 100%);
+}
+
+.py-guide-btn-primary:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+/* Hộp nhập câu hỏi (hỗ trợ PC không có micro hoặc người ngại nói) */
+.py-guide-ask-form {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.py-guide-ask-input {
+  flex: 1;
+  min-height: 50px;
+  padding: 0 14px;
+  border: 2px solid #94A3B8;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #0F172A;
+  font-family: inherit;
+  font-size: 15.5px;
+}
+
+.py-guide-ask-input:focus {
+  outline: none;
+  border-color: #0E7490;
+  box-shadow: 0 0 0 3px rgba(14, 116, 144, 0.18);
+}
+
+.py-guide-ask-submit {
+  min-width: 78px;
+  min-height: 50px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 12px;
+  background: #D97706;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.py-guide-ask-submit:hover {
+  background: #B45309;
+}
+
+/* Nhóm gợi ý nhanh */
+.py-guide-section-title {
+  margin: 2px 0 8px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.py-guide-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.py-guide-quick-btn {
+  min-height: 50px;
+  padding: 8px 12px;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #0B3D4C;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 140ms ease, border-color 140ms ease;
+}
+
+.py-guide-quick-btn:hover,
+.py-guide-quick-btn.active {
+  background: #E0F2FE;
+  border-color: #0E7490;
+  color: #0B3D4C;
+}
+
+.py-guide-quick-btn:last-child {
+  grid-column: span 2;
+}
+
+/* Thẻ kết quả & bảng thông tin */
+.py-guide-card {
+  background: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+}
+
+.py-guide-card-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #0B3D4C;
+  line-height: 1.3;
+}
+
+.py-guide-card-text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #1E293B;
+  white-space: pre-line;
+}
+
+.py-guide-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+}
+
+.py-guide-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  min-width: 340px;
+}
+
+.py-guide-table th {
+  background: #E0F2FE;
+  color: #0B3D4C;
+  font-weight: 700;
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1.5px solid #BAE6FD;
+}
+
+.py-guide-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #E2E8F0;
+  color: #1E293B;
+  vertical-align: top;
+}
+
+.py-guide-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Danh sách thẻ địa điểm tương tác (Xem bản đồ & Chỉ đường) */
+.py-guide-places-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.py-guide-place-item {
+  border: 1.5px solid #CBD5E1;
+  border-radius: 14px;
+  padding: 12px;
+  background: #F8FAFC;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.py-guide-place-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.py-guide-place-name {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #0B3D4C;
+  line-height: 1.3;
+}
+
+.py-guide-place-rating {
+  background: #FEF3C7;
+  color: #92400E;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.py-guide-place-meta {
+  font-size: 13.5px;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.py-guide-place-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.py-guide-place-btn {
+  flex: 1;
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: 11px;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.py-guide-place-btn-map {
+  border: none;
+  background: #0E7490;
+  color: #FFFFFF;
+}
+
+.py-guide-place-btn-map:hover {
+  background: #0B3D4C;
+}
+
+.py-guide-place-btn-dir {
+  border: 1.5px solid #0E7490;
+  background: #FFFFFF;
+  color: #0B3D4C;
+}
+
+.py-guide-place-btn-dir:hover {
+  background: #E0F2FE;
+}
+
+.py-guide-notice {
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #FEF3C7;
+  border: 1.5px solid #F59E0B;
+  color: #78350F;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.py-guide-source {
+  font-size: 13px;
+  color: #475569;
+  font-weight: 500;
+}
+
+/* Mobile Responsive (< 900px) */
+@media (max-width: 899px) {
+  .py-guide-fab {
+    display: none !important;
+  }
+
+  .py-guide-header-label-full {
+    display: none;
+  }
+
+  .py-guide-header-label-short {
+    display: inline;
+  }
+
+  .header-pill-btn.py-guide-header-btn {
+    padding: 0 11px;
+    font-size: 0.78rem;
+    min-height: 36px;
+  }
+
+  .py-guide-drawer {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100vw;
+    height: 94dvh;
+    border-radius: 22px 22px 0 0;
+    transform: translateY(100%);
+    box-shadow: 0 -10px 30px rgba(11, 61, 76, 0.35);
+  }
+
+  .py-guide-drawer.open {
+    transform: translateY(0);
+  }
+
+  .py-guide-header {
+    border-radius: 22px 22px 0 0;
+    padding: 12px 14px;
+  }
+
+  .py-guide-stage {
+    max-width: 240px;
+  }
+
+  .py-guide-quick-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .nav-tab {
+    font-size: 0.68rem;
+    padding: 0 2px;
+  }
+}

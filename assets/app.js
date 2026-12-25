@@ -1329,5 +1329,28 @@
     handleInitialDeepLink();
   }
 
+  // Public bridge for Hướng dẫn viên Avatar widget
+  window.PhuYenAtlas = {
+    getPlaces: () => allPlaces,
+    focusPlaceById: (placeId) => {
+      if (!placeId) return false;
+      const found = allPlaces.find((p) => p.id === placeId);
+      if (!found) return false;
+      if (window.innerWidth < 900 && state.mobileView !== 'map') {
+        switchMobileView('map');
+      }
+      if (!filteredPlaces.some((p) => p.id === found.id)) {
+        state.category = 'ALL';
+        state.district = 'ALL';
+        state.search = '';
+        state.favoritesOnly = false;
+        state.exactPhotoOnly = false;
+        applyFilters(false);
+      }
+      selectPlace(found, { openSheet: true });
+      return true;
+    },
+  };
+
   boot();
 })();
