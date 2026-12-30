@@ -236,18 +236,80 @@
 
     const url =
       `https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lng}` +
-      `&current=temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,rain,weather_code,wind_speed_10m,is_day` +
-      `&hourly=precipitation_probability&forecast_days=1&timezone=Asia%2FHo_Chi_Minh`;
+      `&current=temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,rain,weather_code,wind_speed_10m,wind_gusts_10m,is_day` +
+      `&hourly=precipitation_probability` +
+      `&daily=temperature_2m_max,precipitation_sum` +
+      `&models=ecmwf_ifs025,gfs_seamless,icon_seamless` +
+      `&forecast_days=3&timezone=Asia%2FHo_Chi_Minh`;
+
+    const marineUrl =
+      `https://marine-api.open-meteo.com/v1/marine?latitude=${p.lat}&longitude=${p.lng}` +
+      `&current=wave_height&timezone=Asia%2FHo_Chi_Minh`;
 
     const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), 8000);
+    const timer = setTimeout(() => ctrl.abort(), 8500);
     try {
-      const res = await fetch(url, { signal: ctrl.signal });
+      const [wRes, mRes] = await Promise.allSettled([
+        fetch(url, { signal: ctrl.signal }).then(r => (r.ok ? r.json() : null)),
+        fetch(marineUrl, { signal: ctrl.signal }).then(r => (r.ok ? r.json() : null)),
+      ]);
       clearTimeout(timer);
-      if (!res.ok) return null;
-      const json = await res.json();
+      const json = wRes.status === 'fulfilled' ? wRes.value : null;
       if (!json || !json.current) return null;
-      const data = interpretWmoWeather(json.current, json.hourly);
+
+      // Chuẩn hóa current từ mô hình chính (ưu tiên ECMWF -> GFS -> ICON)
+      const curRaw = json.current;
+      const pickCur = (field) =>
+        curRaw[`${field}_ecmwf_ifs025`] ?? curRaw[`${field}_gfs_seamless`] ?? curRaw[`${field}_icon_seamless`] ?? curRaw[field];
+      const normalizedCurrent = {
+        time: curRaw.time,
+        weather_code: pickCur('weather_code'),
+        rain: pickCur('rain'),
+        precipitation: pickCur('precipitation'),
+        temperature_2m: pickCur('temperature_2m'),
+        apparent_temperature: pickCur('apparent_temperature'),
+        relative_humidity_2m: pickCur('relative_humidity_2m'),
+        wind_speed_10m: pickCur('wind_speed_10m'),
+        is_day: pickCur('is_day'),
+      };
+      const hourlyRaw = json.hourly || {};
+      const normalizedHourly = {
+        time: hourlyRaw.time || [],
+        precipitation_probability:
+          hourlyRaw.precipitation_probability_ecmwf_ifs025 ||
+          hourlyRaw.precipitation_probability_gfs_seamless ||
+          hourlyRaw.precipitation_probability ||
+          [],
+      };
+
+      const data = interpretWmoWeather(normalizedCurrent, normalizedHourly);
+      data.windGustKmh = Math.round(Number(pickCur('wind_gusts_10m') ?? data.windKmh));
+
+      // Đối chiếu đồng thuận 3 mô hình (ECMWF, GFS, ICON) cho hôm nay
+      const daily = json.daily || {};
+      const mKeys = ['ecmwf_ifs025', 'gfs_seamless', 'icon_seamless'];
+      const rVals = mKeys
+        .map(m => daily[`precipitation_sum_${m}`]?.[0])
+        .filter(v => v != null)
+        .map(Number);
+      const tVals = mKeys
+        .map(m => daily[`temperature_2m_max_${m}`]?.[0])
+        .filter(v => v != null)
+        .map(Number);
+      if (rVals.length > 0) {
+        const rainCnt = rVals.filter(v => v >= 0.5).length;
+        const spread = tVals.length >= 2 ? Math.max(...tVals) - Math.min(...tVals) : 0;
+        data.modelAgreement = spread <= 2.5 && (rainCnt === 0 || rainCnt === rVals.length) ? 'Tốt' : (spread <= 4 ? 'Trung bình' : 'Thấp');
+        data.rainConsensus = rainCnt > 0
+          ? `${rainCnt}/${rVals.length} mô hình mưa (${Math.min(...rVals).toFixed(1)}–${Math.max(...rVals).toFixed(1)} mm)`
+          : `0/${rVals.length} mô hình mưa`;
+      }
+
+      // Chiều cao sóng biển (Open-Meteo Marine cho điểm ven biển Phú Yên)
+      const mJson = mRes.status === 'fulfilled' ? mRes.value : null;
+      const wh = mJson?.current?.wave_height;
+      data.waveHeightM = wh != null && !Number.isNaN(Number(wh)) ? Number(wh).toFixed(1) : null;
+
       weatherCache.set(cacheKey, { ts: Date.now(), data });
       return data;
     } catch {
@@ -300,9 +362,15 @@
         </div>
         <div class="weather-metric-item">
           <strong class="tabular">${w.windKmh} km/h</strong>
-          <span>Tốc độ gió</span>
+          <span>Gió${w.windGustKmh ? ` (giật ${w.windGustKmh})` : ''}</span>
         </div>
       </div>
+      ${(w.rainConsensus || w.waveHeightM || w.feelsLike >= 33) ? `
+      <div style="margin-top:8px;padding:7px 10px;border-radius:10px;background:rgba(15,23,42,0.06);font-size:12px;line-height:1.45;">
+        ${w.rainConsensus ? `<div><strong>3 mô hình (ECMWF/GFS/ICON):</strong> ${escapeHtml(w.rainConsensus)} • Đồng thuận: <strong>${escapeHtml(w.modelAgreement || 'Tốt')}</strong></div>` : ''}
+        ${w.waveHeightM ? `<div>🌊 <strong>Sóng biển ven bờ:</strong> ~${escapeHtml(w.waveHeightM)} m</div>` : ''}
+        ${w.feelsLike >= 33 ? `<div>🌡️ <strong>Lưu ý nắng nóng:</strong> Cảm giác ${w.feelsLike}°C — nên mang nước &amp; chống nắng khi tham quan.</div>` : ''}
+      </div>` : ''}
       <div class="weather-actions">
         <button class="weather-action-btn primary" id="openWindyRadarBtn" type="button">Xem radar mưa Windy</button>
         <a class="weather-action-btn" href="${windyUrl}" target="_blank" rel="noopener noreferrer">Mở Windy.com ↗</a>
